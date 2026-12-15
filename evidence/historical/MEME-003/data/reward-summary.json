@@ -1,0 +1,17 @@
+{
+  "sample_size": 23,
+  "incoming_count": 4,
+  "outgoing_count": 19,
+  "incoming_usdc": "1802.028508",
+  "outgoing_usdc": "1150.018248",
+  "minimum_usdc": "0.194194",
+  "maximum_usdc": "727.644318",
+  "outflow_median_usdc": "2.465755",
+  "two_topup_usdc": "8000000",
+  "jason_lag_seconds": 374,
+  "trade_net_lamports": -198714053,
+  "core_pair_after_network": [
+    66598420,
+    -265312473
+  ]
+}

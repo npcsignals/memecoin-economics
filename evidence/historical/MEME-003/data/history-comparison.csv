@@ -1,0 +1,10 @@
+metric,earlier,later,same_estimand,source,boundary
+Average daily category volume,2023 USD 1.1bn,2024 USD 9.7bn,Yes within vendor category,S04,Sample membership and coverage evolve; years are calendar comparisons and not split at first program transaction
+Memecoin demand proxy,2021 swing USD 88bn market-cap peak,2024 swing USD 150.6bn market-cap peak,Yes within vendor category,S04,Marginal price times supply is not capital deployed
+Same-chain distribution,BONK airdrop late 2022,Pump bonding-curve issuance 2024 onward,Mechanism comparison,N20 S05,Apples-to-apples ownership or P&L comparison unavailable
+Launch counts,No full pre-2024 Solana memecoin universe,11.5m newly traded Solana tokens Nov 2025 to Oct 2026,No,S07 N31,Uses first observed trading slice and includes tokens outside Pump
+Lifetime,Survival-selected DOGE SHIB PEPE and BONK,79% of observed Pump-fun tokens did not trade after launch day,No,S01 S07 N20,Activity cessation is not terminal delisting or economic failure
+Liquidity,No matched historical depth at equal trade size,Sample PumpSwap venue quote reserve at selected swaps,No,S05 N27,Use fixed quote and slippage criterion for a full panel
+Attention fragmentation,No comparable early measure,Platform callouts and many parallel launches measured separately,No,N02 S07,App events are not impressions or cross-platform attention shares
+Realized wallet outcomes,No matched attribution-ready series,Bitquery versus CoinGecko different estimates plus own scoped reconciliation,No,S10 S11 N27,No causal inference or market-level estimate
+Fee revenue,No protocol-equivalent historical series,Contemporary launchpad and app revenue estimates,No,S31 N03,Program changes and incentives preclude raw pooling

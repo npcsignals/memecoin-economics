@@ -1,0 +1,36 @@
+{
+  "total_transactions": 257,
+  "baseline_transactions": 23,
+  "core_swap_count": 4,
+  "core_quote_net_lamports": -198654053,
+  "core_lp_fee": 3211056,
+  "core_protocol_fee": 926203,
+  "core_creator_fee": 15279866,
+  "core_network_fee": 60000,
+  "core_pnl_after_network": -198714053,
+  "core_native_cash": -200558453,
+  "core_account_deposit": 1844400,
+  "core_pair_after_network": [
+    66598420,
+    -265312473
+  ],
+  "core_quote_reserve_range": [
+    25163173692,
+    135715244410
+  ],
+  "core_gross_quote_turnover": 1619681387,
+  "jason_timing_seconds": 374,
+  "control_event_count": 9,
+  "control_wallets": 9,
+  "control_closed_wallets": 0,
+  "libra_usdc_out": 25900000000000,
+  "libra_sol_net": 191021316510553,
+  "libra_rows": 22,
+  "payout_probes": 6,
+  "payout_funding_rows": 2,
+  "probes": {
+    "jason": 3,
+    "wolf": 18,
+    "sniper": 4
+  }
+}

@@ -1,0 +1,8 @@
+# Limitations
+
+- Separate coverage universes include listed market categories, created mints, first-traded tokens, program graduations and secondary pools. A matched pre/post time series of cross-chain launches, effective liquidity and lifetimes was unavailable. DOGE, SHIB and PEPE are survival-selected historical contrasts.
+- Market cap extrapolates a marginal price over supply. Volume is turnover and can repeat the same funds. Liquidity is reserves and executable depth at a stated size and slippage. A migration, a last trade and an absence of subsequent observed trades measure different things.
+- Bitquery documents missing slots and program-version gaps. Its studies use different horizons and exclusions. Its 2.9 million figure refers to wallet observations under a method with filters, with no conversion into people. Thin USD prices, residual holdings, private costs, custody and transfers can change outcomes. No vendor bulk datasets were independently rerun.
+- One chain snapshot source was used for transaction arithmetic, with explorer cross-check available for the linked transfer. Included RPC JSON is a point-in-time capture from a public provider, not independently validated raw block consensus.
+- MELANIA/LIBRA/WOLF and Arena are source-reported cases. They have not been reconstructed transaction by transaction here. The external date window is an indexed public-source review. Deleted, unindexed, inaccessible and member-only records can change coverage. The current complete legal docket was not independently authenticated.
+- No private sales, contracts, centralized exchange customer identities, beneficial control or motives have been inferred. No examined party was contacted.

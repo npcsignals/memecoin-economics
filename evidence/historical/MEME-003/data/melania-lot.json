@@ -1,0 +1,9 @@
+{
+  "bought_token_atoms": 753642430255,
+  "cost_usdc_base_units": 40000000000,
+  "sold_token_atoms": 651000000000,
+  "proceeds_usdc_base_units": 2455237388799,
+  "residual_token_atoms": 102642430255,
+  "allocated_basis_usdc": "34552.19",
+  "realized_usdc_before_separate_costs": "2420685.19"
+}

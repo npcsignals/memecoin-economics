@@ -1,0 +1,16 @@
+id,case,selection,coverage,claims,limits
+K01,Matched entry and exit on one Pump-origin mint,Accounting control,Finalized RPC TX1–TX4,C20,Unknown funding origin and promotion exposure; no inference of motive
+K02,Sahil Files JASON and MOTHER lead,Disputed attribution with a linked transaction,Finalized RPC TX5 and bounded address follow-up,C21 C22 C33 C36 C37,Ordinary exchange withdrawal or unrelated settlement; identity and purpose unresolved
+K03,MELANIA LIBRA and WOLF,Promoted cross-chain recurring pattern,Bubblemaps reported ledger path and public response,C23 C24,Shared services and legitimate counterparties possible; bridge replay and ownership unresolved
+K04,Arena,Dominant counterparty and possible loop,Bitquery account of a direct PumpSwap pool,C18 C19,Pre-funding and concentration do not establish common control; missing independent replay
+K05,PEPE,Pre-launchpad counterpoint,Reported 2023 Ethereum multisig outflow,C03 C30,No independent receipt replay or adjudication here
+K06,Operation Token Mirrors,Legal contrast,DOJ releases recording pleas and sentencing,C26,Separate cases and venue; outcomes do not transfer to other actors
+K07,December Block0 activation,Contemporaneous mechanism and implementation control,Finalized switch-on receipt and official IDL/CPI cross-check,C10 C13 C14 C38 C42,Before-after evidence cannot identify coordination or displacement size
+K08,JASON payment and promotion lead,"Same address, same day and matched cross-check","Transfers, cutoff and public promotion timestamp",M02–M30 and CASES.md,No verified consideration or recipient identity
+K09,MELANIA early trade and bridge lead,"Mint identification, sniper-address window, route audit",Partial path documented by Bubblemaps,M02–M30 and CASES.md,Full inventory and EVM redemption tie incomplete
+K10,LIBRA asset conversion,Two frozen-address leads and a bounded Solana swap window,Post-launch disposal distinct from launch economics,M02–M30 and CASES.md,"Do not sum swaps, onward movements and loss claims"
+K11,WOLF deployment and recurrence,"Mint from historical map, earliest available chain samples",Mint collision resolved in target selection,M02–M30 and CASES.md,Full earlier bridge path and benefited actors unresolved
+K12,Arena accounting lead,A top-scoring wallet-pool example,Vendor chart and aggregate arithmetic,M02–M30 and CASES.md,"Pool mint, precise time and address pair unavailable in evidence excerpt"
+K13,Callout distribution,Receipt-based December funding control,Payments into reported program distributor,M02–M30 and CASES.md,Broader payout census and payer exposure are distinct
+K14,BONK historical distribution,Mint allocation model and independent disclosure,Control for airdrop rather than early buy/late sale,M02–M30 and CASES.md,Survivorship and 50% vs 52% allocation definition
+K15,DOGE public community funding,Archived use-of-funds purpose and project history,Tipping and public fundraising as mechanism control,M02–M30 and CASES.md,No matched chain-window comparison to targeted Solana venues

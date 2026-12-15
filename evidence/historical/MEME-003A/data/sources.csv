@@ -1,0 +1,13 @@
+id,source,type,url,limit
+S01,Bubblemaps WOLF investigation,original allegation,https://blog.bubblemaps.io/wolf-how-the-libra-creator-tried-to-hide-his-next-token/,Publisher screenshots and path diagram; claims differ in their verification level
+S02,Bitquery Arena investigation,original allegation,https://www.bitquery.io/investigations/who-got-rich-on-pumpfun,Published 2026-10-22; case-specific receipt identifiers absent in inspected public HTML
+S03,Pump fee terms,official terms,https://pump.fun/docs/fees,Current terms cannot be backdated to unidentified pool
+S04,Pump public docs,program documentation,https://github.com/pump-fun/pump-public-docs,Program versions and pool configuration matter
+S05,Solana mainnet JSON-RPC,finalized observations,https://api.mainnet-beta.solana.com,Rate limiting and indexed address-history limits
+S06,Flashbots Ethereum RPC,receipt and logs,https://rpc.flashbots.net,Archived block receipts with canonical block hash
+S07,Ethereum PublicNode,block and signed transaction,https://ethereum-rpc.publicnode.com,Direct receipt endpoint returned null; checked matching block receipts
+S08,deBridge order API,protocol index,https://dln-api.debridge.finance/api/Orders/0x7637748a4b6380d2eaa4877883676acbc625811a7d27ad5ae8c4da9cf4756236,Verify order ID and asset movement against each finalized chain
+S09,Hurlock v Kelsier Ventures,public docket mirror,https://dockets.justia.com/docket/new-york/nysdce/1:2025cv03891/642202,LIBRA proceeding is distinct from a finding on WOLF or Arena
+S10,Dexscreener,market discovery,https://docs.dexscreener.com/api/reference,Listings are incomplete historical evidence
+S11,Bubblemaps original X thread,original allegation,https://x.com/bubblemaps/status/1900928487365427562,Publisher thread distinct from archived promotion
+S12,Routescan transfer results,discovery index,https://api.routescan.io/,Ethereum leads replayed against receipts/logs; some other networks unsupported

@@ -1,0 +1,24 @@
+MEME-001-article.md memecoin-economics/article/MEME-001-article.md
+MEME-001-documentation.zip CRC pass
+MEME-001-executive-summary.md memecoin-economics/MEME-001-executive-summary.md
+MEME-001-preview.html standalone HTML edition
+MEME-001-quality-review.md memecoin-economics/qa/MEME-001-quality-review.md
+MEME-002-article.md memecoin-economics/article/MEME-002-article.md
+MEME-002-documentation.zip CRC pass
+MEME-002-executive-summary.md memecoin-economics/MEME-002-executive-summary.md
+MEME-002-preview.html standalone HTML edition
+MEME-002-publication-readiness.md memecoin-economics/MEME-002-publication-readiness.md
+MEME-002-quality-review.md memecoin-economics/qa/MEME-002-quality-review.md
+MEME-003-article.md memecoin-economics/article/MEME-003-article.md
+MEME-003-documentation.zip CRC pass
+MEME-003-executive-summary.md memecoin-economics/MEME-003-executive-summary.md
+MEME-003-preview.html memecoin-economics/visualizations/standalone.html
+MEME-003-publication-readiness.md memecoin-economics/MEME-003-publication-readiness.md
+MEME-003-quality-review.md memecoin-economics/qa/MEME-003-quality-review.md
+MEME-003A-Arena-report.md reports/MEME-003A-Arena-report.md
+MEME-003A-WOLF-report.md reports/MEME-003A-WOLF-report.md
+MEME-003A-documentation.zip CRC pass
+MEME-003A-editorial-recommendation.md reports/MEME-003A-editorial-recommendation.md
+MEME-003A-executive-summary.md reports/MEME-003A-executive-summary.md
+MEME-003A-preview.html index.html
+MEME-003A-quality-review.md reports/MEME-003A-quality-review.md

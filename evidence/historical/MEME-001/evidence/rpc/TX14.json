@@ -1,0 +1,103 @@
+{
+  "jsonrpc": "2.0",
+  "result": {
+    "blockTime": 1719331453,
+    "meta": {
+      "computeUnitsConsumed": 300,
+      "err": null,
+      "fee": 10000,
+      "innerInstructions": [],
+      "logMessages": [
+        "Program 11111111111111111111111111111111 invoke [1]",
+        "Program 11111111111111111111111111111111 success",
+        "Program 11111111111111111111111111111111 invoke [1]",
+        "Program 11111111111111111111111111111111 success"
+      ],
+      "postBalances": [
+        9042346013,
+        0,
+        258853777,
+        1
+      ],
+      "postTokenBalances": [],
+      "preBalances": [
+        9042357013,
+        0,
+        258852777,
+        1
+      ],
+      "preTokenBalances": [],
+      "rewards": [],
+      "status": {
+        "Ok": null
+      }
+    },
+    "slot": 273951629,
+    "transaction": {
+      "message": {
+        "accountKeys": [
+          {
+            "pubkey": "9kDgyDEYGQCShMGMLDS7K9xTtHeWgmfyfYeF4YDTxx5m",
+            "signer": true,
+            "source": "transaction",
+            "writable": true
+          },
+          {
+            "pubkey": "AEJubkakDFrjPNCGXXeobaBHx1Udp6M8nJrSoN6WNXYm",
+            "signer": true,
+            "source": "transaction",
+            "writable": true
+          },
+          {
+            "pubkey": "3bzbmH78ceeg8fn4MKpB5jjv51SZVPCQ59f7ZWbE1uUs",
+            "signer": false,
+            "source": "transaction",
+            "writable": true
+          },
+          {
+            "pubkey": "11111111111111111111111111111111",
+            "signer": false,
+            "source": "transaction",
+            "writable": false
+          }
+        ],
+        "instructions": [
+          {
+            "parsed": {
+              "info": {
+                "destination": "AEJubkakDFrjPNCGXXeobaBHx1Udp6M8nJrSoN6WNXYm",
+                "lamports": 1000,
+                "source": "9kDgyDEYGQCShMGMLDS7K9xTtHeWgmfyfYeF4YDTxx5m"
+              },
+              "type": "transfer"
+            },
+            "program": "system",
+            "programId": "11111111111111111111111111111111",
+            "stackHeight": 1
+          },
+          {
+            "parsed": {
+              "info": {
+                "destination": "3bzbmH78ceeg8fn4MKpB5jjv51SZVPCQ59f7ZWbE1uUs",
+                "lamports": 1000,
+                "source": "AEJubkakDFrjPNCGXXeobaBHx1Udp6M8nJrSoN6WNXYm"
+              },
+              "type": "transfer"
+            },
+            "program": "system",
+            "programId": "11111111111111111111111111111111",
+            "stackHeight": 1
+          }
+        ],
+        "recentBlockhash": "BxteAS5D6F75X4eokENXBqF5wFR3B67Kshcjnn4z5HL1"
+      },
+      "signatures": [
+        "2xQU6a3d2n4Gt31ueCmjkz9WiJ31HNQ8SPFNNY2dAheVUcty5QDnGB46qpWAbDjqjTuKEhFEYbSmvkMqFe3RCNFw",
+        "d5PNLmi5z8snDiFM2MRs2XwNsiEqSRxhTGkUzuHsEWBv8QJSDAp9zoJH9iPhuQG6EpTBNzgyncmgpmypX2n2ZJJ"
+      ]
+    },
+    "transactionIndex": 50,
+    "version": "legacy"
+  },
+  "id": "TX14"
+}

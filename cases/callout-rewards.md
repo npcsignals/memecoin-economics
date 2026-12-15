@@ -1,0 +1,5 @@
+# Callout Rewards | Principal mechanism
+
+[December 5](https://solscan.io/tx/5AWS8eEMFHRkK1kJk85hTCWm1NTypQGrVceL5XenUk9FgZonnuo5SvP6aVutEfciHbQgFt6uY8zi3a1W3tuk7C7y) and [December 10](https://solscan.io/tx/2XJ4G7BPFLLrCx6sKpdsbFhfuwVHb5A8GUtEeGqpc5KpFhMfTh9K7oGJweSRysWygLCuc5DuqfNErvsq4inWZjww) deposits moved 5m and 3m USDC respectively from the same immediate source. In the December 10 sample, 19 transfers to distinct addresses moved 1,150.018248 USDC out. The four smaller observed credits are kept in the ledger and excluded from both headline figures. The 3m top-up happened after the 19 outflows. [Exact ledger](../evidence/historical/MEME-003/data/reward-ledger.csv)
+
+The [published terms](https://pump.fun/docs/callout-reward-terms) permit discretionary rewards tied to internal measures, with retention and recovery provisions and manipulation screening. The account’s program attribution is supported by the external investigator. A transfer can be confirmed independently of which call triggered it, which account ultimately funded it, and whether the associated trader made money.

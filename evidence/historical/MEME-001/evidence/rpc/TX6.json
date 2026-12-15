@@ -1,0 +1,149 @@
+{
+  "jsonrpc": "2.0",
+  "result": {
+    "blockTime": 1718608065,
+    "meta": {
+      "computeUnitsConsumed": 600,
+      "err": null,
+      "fee": 10000,
+      "innerInstructions": [],
+      "logMessages": [
+        "Program 11111111111111111111111111111111 invoke [1]",
+        "Program 11111111111111111111111111111111 success",
+        "Program 11111111111111111111111111111111 invoke [1]",
+        "Program 11111111111111111111111111111111 success",
+        "Program 11111111111111111111111111111111 invoke [1]",
+        "Program 11111111111111111111111111111111 success",
+        "Program 11111111111111111111111111111111 invoke [1]",
+        "Program 11111111111111111111111111111111 success"
+      ],
+      "postBalances": [
+        657779723,
+        979968,
+        409177027,
+        1447680,
+        1,
+        42706560
+      ],
+      "postTokenBalances": [],
+      "preBalances": [
+        658769721,
+        0,
+        409176997,
+        1447680,
+        1,
+        42706560
+      ],
+      "preTokenBalances": [],
+      "rewards": [],
+      "status": {
+        "Ok": null
+      }
+    },
+    "slot": 272337200,
+    "transaction": {
+      "message": {
+        "accountKeys": [
+          {
+            "pubkey": "BBGgBegmJjb1q8W9J56CwUBDeG5XDGhoZjveV66sYqPH",
+            "signer": true,
+            "source": "transaction",
+            "writable": true
+          },
+          {
+            "pubkey": "12JnekvsU1GBDvdM4eoeBJeaHZtnPWdeLCDHzzr4NXYm",
+            "signer": true,
+            "source": "transaction",
+            "writable": true
+          },
+          {
+            "pubkey": "3bzbmH78ceeg8fn4MKpB5jjv51SZVPCQ59f7ZWbE1uUs",
+            "signer": false,
+            "source": "transaction",
+            "writable": true
+          },
+          {
+            "pubkey": "6q1MC53TnB7aRe31wWk5oqnQauQ21e3rEUVMMssAw48a",
+            "signer": false,
+            "source": "transaction",
+            "writable": true
+          },
+          {
+            "pubkey": "11111111111111111111111111111111",
+            "signer": false,
+            "source": "transaction",
+            "writable": false
+          },
+          {
+            "pubkey": "SysvarRecentB1ockHashes11111111111111111111",
+            "signer": false,
+            "source": "transaction",
+            "writable": false
+          }
+        ],
+        "instructions": [
+          {
+            "parsed": {
+              "info": {
+                "nonceAccount": "6q1MC53TnB7aRe31wWk5oqnQauQ21e3rEUVMMssAw48a",
+                "nonceAuthority": "BBGgBegmJjb1q8W9J56CwUBDeG5XDGhoZjveV66sYqPH",
+                "recentBlockhashesSysvar": "SysvarRecentB1ockHashes11111111111111111111"
+              },
+              "type": "advanceNonce"
+            },
+            "program": "system",
+            "programId": "11111111111111111111111111111111",
+            "stackHeight": 1
+          },
+          {
+            "parsed": {
+              "info": {
+                "destination": "12JnekvsU1GBDvdM4eoeBJeaHZtnPWdeLCDHzzr4NXYm",
+                "lamports": 979968,
+                "source": "BBGgBegmJjb1q8W9J56CwUBDeG5XDGhoZjveV66sYqPH"
+              },
+              "type": "transfer"
+            },
+            "program": "system",
+            "programId": "11111111111111111111111111111111",
+            "stackHeight": 1
+          },
+          {
+            "parsed": {
+              "info": {
+                "destination": "12JnekvsU1GBDvdM4eoeBJeaHZtnPWdeLCDHzzr4NXYm",
+                "lamports": 30,
+                "source": "BBGgBegmJjb1q8W9J56CwUBDeG5XDGhoZjveV66sYqPH"
+              },
+              "type": "transfer"
+            },
+            "program": "system",
+            "programId": "11111111111111111111111111111111",
+            "stackHeight": 1
+          },
+          {
+            "parsed": {
+              "info": {
+                "destination": "3bzbmH78ceeg8fn4MKpB5jjv51SZVPCQ59f7ZWbE1uUs",
+                "lamports": 30,
+                "source": "12JnekvsU1GBDvdM4eoeBJeaHZtnPWdeLCDHzzr4NXYm"
+              },
+              "type": "transfer"
+            },
+            "program": "system",
+            "programId": "11111111111111111111111111111111",
+            "stackHeight": 1
+          }
+        ],
+        "recentBlockhash": "6b1Agt2WB1G9PMxGXyQvCtriSuzMKmyb43CKaedwFZAq"
+      },
+      "signatures": [
+        "56qV1ksmMcco2A7oPMU16rCk9x76FDGeSn1izsq2YYvoN1Pyt1P61PxR5xnLsNG3AVbVae25jQGpLF8pbynWWr41",
+        "2rFASska6pJAwhnf7Mp1JQ9bTTEqJE7TcuZqqDbAQC5a91sQQpgi4DpqTWjW2Tb7hmxjFGZMivGUZSigqPjFSRYV"
+      ]
+    },
+    "transactionIndex": 1667,
+    "version": "legacy"
+  },
+  "id": "TX6"
+}

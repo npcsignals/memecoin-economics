@@ -1,0 +1,12 @@
+# Limitations and unanswered questions
+
+1. No defensible universe of ordinary-human wallets or harmonized multi-chain history. The four independently matched swaps form one-wallet accounting with two partial observation periods. The neighboring same-pool window is selected, shallow and cannot identify losers, winners or authorship by itself. Wallet P&L studies do not use a shared basis rule or coverage period.
+2. Missing inventory basis, centralized-exchange transactions, bridging destination history beyond the selected legs, paid subscriptions, off-chain contracts and private communication. One on-chain movement reveals immediate economic endpoints only.
+3. Original JASON and WOLF promotional texts were not both authenticated, precise WOLF promotion timing remains uncertain, and event studies lack a full volume/depth panel and matched control launches. Address histories and archive coverage are bounded by available RPC pages.
+4. The funding connection between January MELANIA and February LIBRA-era transfers survives a message-level test. Any extension to WOLF across repeated intermediary services requires independent validation. No industry prevalence estimate flows from this purposive sample.
+5. In the LIBRA November sample, exact USDC debits were identified against observed native plus WSOL credits. Partial subtotal cannot measure the complete legal freeze, withdrawal amount, downstream redemption, corporate gain or external funding. Source-explained volumes may be correct overall, but we cannot generalize the subtotal.
+6. Allocation disclosures for BONK differ. Different category presentations and definitions remain open. DOGE fundraising evidence is a documented institutional or project account, not a same-chain counterfactual.
+7. Reward metrics and direct receipt probes cannot identify the net profits of people who tailed, shared ultimate sources, or the cash-flow basis of a named party. A published peak multiple is hypothetical.
+8. Indexed source discovery did not authenticate every December post/Telegram channel or complete legal docket. The appendix preserves source types, counterevidence and explicit nulls. No party was contacted.
+
+For March 2025 WOLF the completed ledger work is limited to exact-mint observations and older available transaction index pages. It provides no independently authenticated end-to-end creator funding trace. Arena’s public investigation still lacks a reliably identified mint and signed address/transaction bundle in the retrieved record.

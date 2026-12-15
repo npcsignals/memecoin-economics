@@ -1,0 +1,91 @@
+# Sources
+
+Reviewed through 14 December 2026.
+- **S01** [Dogecoin history and early tipping](https://dogecoin.com/dogepedia/articles/history-of-dogecoin/) · Project history. Launch and community use.
+- **S02** [SHIB token](https://shib.io/tokens/shib) · Project account. Late-2020 Ethereum origin.
+- **S03** [PEPE incident disclosures](https://app.blockworks.com/projects/pepe/disclosures) · Secondary. Contract and August 2023 multisig incident.
+- **S04** [State of Memecoins 2025](https://www.coingecko.com/research/publications/state-of-memecoins-2025) · Vendor research. Category market volume and value.
+- **S05** [Pump public program documentation](https://github.com/pump-fun/pump-public-docs/blob/main/docs/PUMP_PROGRAM_README.md) · Protocol documentation. Curve and canonical migration.
+- **S06** [Pump fee schedule](https://pump.fun/docs/fees) · Operator documentation. Snapshot dated 7 December 2026.
+- **S07** [Bitquery launch and survival study](https://bitquery.io/investigations/solana-launchpad-year) · Vendor research. 2025–26 Solana archive, coverage gaps.
+- **S08** [Pump.fun Graduation Regime Windows](https://arxiv.org/abs/2607.02823) · Preprint. Effective visibility around six minutes and social-presence association.
+- **S09** [Bitquery late-November launch cohort](https://www.bitquery.io/blog/pump-fun-api-new-token-listener) · Vendor research. Seven-day cohort.
+- **S10** [Bitquery wallet outcome study](https://www.bitquery.io/investigations/solana-memecoin-traders-lose-money) · Vendor research. SOL cash outcome, selected weeks and matched sample.
+- **S11** [CoinGecko April wallet outcomes](https://www.coingecko.com/research/publications/pump-fun-traders-are-making-a-comeback) · Vendor research. USD monthly realization proxy.
+- **S12** [Bitquery large wins investigation](https://www.bitquery.io/investigations/who-got-rich-on-pumpfun) · Vendor research. Wallet-token outliers and transfer heuristic.
+- **S13** [Bitquery early buys and bundles](https://bitquery.io/investigations/pump-fun-snipers-bundles) · Vendor research. Launch-order analysis and inferred groups.
+- **S14** [BONKbot fee structure](https://docs.bonkbot.io/fee-structure) · Operator documentation. Successful swaps and trading rewards.
+- **S15** [Jito bundle documentation](https://github.com/jito-labs/jito-docs/blob/main/docs/source/lowlatencytxnsend.md) · Operator documentation. Ordered atomic transaction bundles.
+- **S16** [SolanaFloor Block0 follow-up](https://solanafloor.com/news/one-week-pumps-block0-fee-bundlers-shifted-block1) · Trade press. Operator and third-party estimates, Jito subsidiary.
+- **S17** [Sahil Files public timeline](https://www.sahilfiles.fun/timeline) · Third-party archive. Entries 17–20 and 22–23, attributed claims and replies.
+- **S18** [Bubblemaps MELANIA/LIBRA reconstruction](https://blog.bubblemaps.io/melania-coin-melania-the-onchain-trail-linking-it-to-libra/) · Investigator report. 2026 retrospective on 2025 events and wallet links.
+- **S19** [Bubblemaps WOLF reconstruction](https://blog.bubblemaps.io/wolf-how-the-libra-creator-tried-to-hide-his-next-token/) · Investigator report. Historical trace and promotion references.
+- **S20** [Milei response](https://www.reuters.com/world/americas/argentinas-opposition-threatens-impeachment-trial-after-milei-touts-crypto-coin-2025-02-16/) · Reporting. Promotion and stated lack of project details.
+- **S21** [Aguilar v. Baton opinion and order](https://law.justia.com/cases/federal/district-courts/new-york/nysdce/1:2025cv00880/635992/184/) · Court document mirror. Docket 184, conclusion and allegations.
+- **S22** [Aguilar public docket feed mirror](https://www.open-public-records.com/court/new-york-26811277.htm) · Docket mirror. Answer listing, entry 190.
+- **S23** [SEC staff statement](https://www.sec.gov/newsroom/speeches-statements/staff-statement-meme-coins) · Regulator staff views. Scope and lack of legal force.
+- **S24** [Commissioner Crenshaw response](https://www.sec.gov/newsroom/speeches-statements/crenshaw-response-staff-statement-meme-coins-022725) · Regulator dissent. Fact-specific objections.
+- **S25** [CLS Global sentencing](https://www.justice.gov/usao-ma/pr/cryptocurrency-financial-services-firm-sentenced-cryptocurrency-wash-trading) · DOJ. Disposition in separate market-making case.
+- **S26** [MyTrade sentencing](https://www.justice.gov/usao-ma/pr/founder-cryptocurrency-financial-services-firm-mytrade-sentenced-market-manipulation-and) · DOJ. Sentencing and admitted conspiracy.
+- **S27** [Xu and Livshits](https://www.usenix.org/conference/usenixsecurity19/presentation/xu-jiahua) · Peer-reviewed conference. Pre-Pump Telegram coordination.
+- **S28** [Barber and Odean](https://doi.org/10.1093/rfs/hhm079) · Peer-reviewed journal. Retail stock-buying attention evidence.
+- **S29** [Muchnik, Aral and Taylor](https://pubmed.ncbi.nlm.nih.gov/23929980/) · Peer-reviewed experiment. Online ratings social influence.
+- **S30** [Przybylski et al.](https://www.sciencedirect.com/science/article/pii/S0747563213000800) · Peer-reviewed journal. FOMO construct, external validity limited.
+- **S31** [Pump protocol dashboard](https://defillama.com/protocol/pump?fees=false&revenue=true&volume=true) · Data aggregator. Product scopes and revenue definitions.
+- **S32** [Bubblemaps December index and MELANIA follow-up](https://blog.bubblemaps.io/huge-sell-offs-on-melania/) · Investigator report. December 9–11 related items and historical MELANIA amounts.
+- **S33** [Derulo and Bubblemaps account](https://cointelegraph.com/news/jason-derulo-sold-token-after-saying-he-wouldnt-bubblemaps) · Reporting. June 2024 allegations and response.
+- **S34** [Solana mainnet public JSON-RPC](https://api.mainnet-beta.solana.com) · Primary chain access. Finalized transaction snapshots, evidence/rpc/.
+- **S35** [2026 Pump Q4 report](https://pumpfunnews.com/reports/state-of-q4-2026/) · Independent sector report. Through late November, not a full quarter.
+- **S36** [Dogecoin tipping](https://dogecoin.com/dogepedia/faq/dogecoin-is-a-joke/) · Project history. Reddit tipping bot.
+- **S37** [MemeFees change log](https://memefees.com/changelog) · Secondary monitor. Block0 rule tracked in December.
+- **S38** [PumpData first week Block0 study](https://pumpdata.fun/research/pump-fun-block-0-fee-first-week) · Vendor analysis. 11 December report, two seven-day SOL-curve windows.
+- **S39** [BlockPinned first 11 hours](https://terminal.blockpinned.com/en/analysis/20261205-pump-not-all-of-pumpfuns-new-block0-fees-go-toward-pump-buybacks-at-the-same-rate/) · Vendor analysis. 5 December stratified fee routing interpretation and Solscan receipts.
+- **S40** [BONKbot referral terms](https://docs.bonkbot.io/rewards/referrals) · Operator documentation. Telemetry and Telegram program terms.
+- **S41** [Pump terms of use](https://pump.fun/docs/terms-and-conditions) · Operator terms. Section 4.9 referral vault and variable fee share.
+- **S42** [Marino et al. Pump.fun preprint](https://arxiv.org/html/2602.14860v1) · Preprint. September 2025 cohort, dataset counts and printed rate.
+- **S43** [Pump Anchor program IDL](https://github.com/pump-fun/pump-public-docs/blob/main/idl/pump.json) · Protocol documentation. Block0 setter discriminator and u64 argument.
+- **S44** [BlockPinned Pump financial snapshot](https://terminal.blockpinned.com/en/pump/) · Vendor dashboard. December 14 supply snapshot and November revenue scope.
+- **S45** [PumpData monthly launch counts](https://pumpdata.fun/research/pump-fun-launches-per-month) · Vendor analysis. March 2025 to partial October 2026; platform-specific counts.
+- **N01** [Pump callout terms](https://wallet.preview.pump.fun/docs/callout-reward-terms) · Operator terms. Internal activity metrics and prohibited conduct.
+- **N02** [Pump caller earnings documentation](https://docs.pump.fun/caller-earnings/) · Operator API docs. Attributed buyers and reward categories.
+- **N03** [BlockPinned December 14 callout analysis](https://terminal.blockpinned.com/en/analysis/20261214-pump-pumpfun-paid-users-more-in-rewards-than-it-earned-from-helping-people-launch-coins/) · Investigator report. Funding receipts and eight reward-day cohorts.
+- **N04** [December 5 funding receipt](https://solscan.io/tx/5AWS8eEMFHRkK1kJk85hTCWm1NTypQGrVceL5XenUk9FgZonnuo5SvP6aVutEfciHbQgFt6uY8zi3a1W3tuk7C7y) · Explorer. USDC source and recipient.
+- **N05** [December 10 funding receipt](https://solscan.io/tx/2XJ4G7BPFLLrCx6sKpdsbFhfuwVHb5A8GUtEeGqpc5KpFhMfTh9K7oGJweSRysWygLCuc5DuqfNErvsq4inWZjww) · Explorer. USDC source and recipient.
+- **N06** [Pump public Telegram feed](https://t.me/s/PumpFun) · Public operator channel. Reward and contest publicity.
+- **N07** [PumpBubble callout leaderboard](https://pumpbubble.fun/kols) · Live community dashboard. Selected earners and market-cap proxies.
+- **N08** [December 1 callout allegation report](https://pumpfunnews.com/news/pump-fun-callout-rewards-debate-what-the-terms-say.html) · Indexed reporting. Full retrospective transcription; original X body unavailable directly.
+- **N09** [Daumen allegation thread](https://www.teapawt.net/bubblemaps/status/2123464351785087045) · X mirror. November 19; repeated side-wallet claim.
+- **N10** [JASON coverage and links to original posts](https://cointelegraph.com/news/jason-derulo-sold-token-after-saying-he-wouldnt-bubblemaps) · Secondary with primary links. Promotion and public reaction.
+- **N11** [JASON contract post reference](https://x.com/jasonderulo/status/1804936436195754144) · Primary link via reporting. Creation time from X status ID; body not independently retrieved.
+- **N12** [Hurlock document 274](https://docs.justia.com/cases/federal/district-courts/new-york/nysdce/1:2025cv03891/642202/274) · Federal court opinion. Dismissal and denial of leave.
+- **N13** [Hurlock document 275](https://docs.justia.com/cases/federal/district-courts/new-york/nysdce/1:2025cv03891/642202/275) · Federal clerk judgment. September 30 disposition.
+- **N14** [Argentina PIA public statement](https://www.mpf.gob.ar/pia/la-procuraduria-de-investigaciones-administrativas-presento-dos-recursos-en-el-marco-de-la-causa-libra/) · Official prosecutorial statement. October dismissal and two December 9 filings.
+- **N15** [Argentina PIA complaint](https://www.mpf.gob.ar/pia/files/2026/12/Recurso-de-queja-causa-Libra-9-12-1.pdf) · Official filing. Challenge to denial of appeal, not judgment.
+- **N16** [Argentina PIA appeal](https://www.mpf.gob.ar/pia/files/2026/12/Recurso-de-apelacion-causa-Libra-9-12-26.pdf) · Official filing. December 9 request, not adjudication.
+- **N17** [Investor standing appeals coverage](https://noticiasargentinas.com/politica/casacion-declaro-inadmisibles-los-recursos-de-los-querellantes-excluidos-de-la-causa--libra_a6b1c3d2107e95c9cb819585a) · Reporting. December 11, separate appellants and procedural issue.
+- **N18** [Bitquery LIBRA disposition trace](https://bitquery.io/investigations/libra-case-dismissed) · Vendor analysis. Frozen addresses and later conversions; Argentine status superseded in part.
+- **N19** [WOLF historical map](https://v2.bubblemaps.io/map?address=7zGKV7JTuVkpB2ERadfjxjHu2GwzLd1M7FzXLN82B1jK&chain=solana) · Interactive investigation map. Exact mint, vendor attribution.
+- **N20** [BONK paper](https://bonk.sfo3.cdn.digitaloceanspaces.com/docs/BONK-Paper.pdf) · Project paper. Airdrop description and allocations.
+- **N21** [BONK SEC-hosted issuer disclosure](https://www.sec.gov/Archives/edgar/data/1771146/000199937126001911/R4.htm) · Issuer filing, not SEC finding. 50% reported distribution.
+- **N22** [Osprey BONK Trust annual report](https://www.otcmarkets.com/file/company/financial-report/496140/content) · Trust report. 52% labelled initial airdrop.
+- **N23** [Bubblemaps loss analysis](https://blog.bubblemaps.io/1-7m-traders-lost-5-8b-on-trump-tokens-trump-melania-and-wlfi/) · Investigator report. Selected token set and estimated wallet outcomes.
+- **N24** [Hurlock proposed pleading](https://ismg-cdn.nyc3.cdn.digitaloceanspaces.com/asset_files/external/govuscourtsnysd6422022051.pdf) · Plaintiff filing mirror. Alleged repeat funding, paragraphs 132 to 138; stipulations not inferred.
+- **N25** [Pump 4 December announcement](https://x.com/Pumpfun/status/2128912647076856158) · Primary permalink via investigator. Date decoded from status ID; body indirect.
+- **N26** [Cofounder 12 December statement](https://x.com/a1lon9/status/2131839825468887241) · Primary permalink via investigator. Date decoded from status ID; body indirect.
+- **N27** [Solana mainnet JSON-RPC](https://api.mainnet-beta.solana.com) · Finalized ledger access. Archived request and response pairs.
+- **N28** [PumpSwap program IDL](https://github.com/pump-fun/pump-public-docs/blob/main/idl/pump_amm.json) · Protocol IDL. Instruction and swap event layouts.
+- **N29** [JASON market token registry](https://solanaterminal.com/solana/token/jason/6SUryVEuDz5hqAxab6QrGfbzWvjN8dC7m29ezSvDpump) · Market registry. Exact symbol candidate; chain validation on select receipts.
+- **N30** [MELANIA token registry](https://dextrading.com/tokens/solana/FUAfBo2jgks6gB4Z4LfZkqSZgzNucisEHqnNebaRxM1P) · Market registry. Mint and reported creator.
+- **N31** [Solana data availability](https://www.bitquery.io/datastore/datasets/pumpfun) · Vendor data dictionary and catalog. Public descriptions and commercial complete download.
+- **N32** [PumpBubble Cupsey profile](https://pumpbubble.fun/kol/cupsey) · Public dashboard. Selected leaderboard view with mutable totals.
+- **N33** [Public Callout feed observations](https://pumpbubble.fun/) · Public dashboard. Examples only; app observations are not causality.
+- **N34** [Public Aguilar docket index](https://www.open-public-records.com/court/new-york-26811277.htm) · Docket feed mirror. Entry 190 metadata, not answer text.
+- **N35** [Circle CCTP V1 domain map](https://developers.circle.com/cctp/v1/supported-domains) · Protocol documentation. Avalanche domain 1 and Solana domain 5.
+- **N36** [Circle CCTP V1 wire format](https://developers.circle.com/cctp/v1/message-format) · Protocol documentation. Header and token-message fields.
+- **N37** [Circle Solana burn instruction](https://github.com/circlefin/solana-cctp-contracts/blob/master/programs/token-messenger-minter/src/token_messenger/instructions/deposit_for_burn.rs) · Protocol implementation. Source instruction order and mint recipient.
+- **N38** [Avalanche C-Chain JSON-RPC](https://api.avax.network/ext/bc/C/rpc) · Chain node. Transaction calldata and event logs.
+- **N39** [Avalanche January 19 source transfer](https://snowtrace.io/tx/0x8e5d331d2f2151774a813e30c0d5fd47648b4ff8e3cac201a56cf9a44058eff8) · Explorer. 40,000 USDC outbound CCTP message.
+- **N40** [TRM Labs LIBRA trace](https://www.trmlabs.com/resources/blog/the-libra-affair-tracking-the-memecoin-that-launched-a-scandal-in-argentina) · Investigator report. LIBRA mint and public promotion.
+- **N41** [Argentine parliamentary question](https://www3.hcdn.gob.ar/dependencias/secparl/dgral_info_parlamentaria/dip/informes/INFORME145JGM.pdf#page=1273) · Parliamentary record. Question states a local-time anchor of 19:01 on February 14.
+- **N42** [Morsy original Callout allegation permalink](https://x.com/morsyxbt/status/2127294668866216363) · X primary permalink via full news transcription. 30 November 06:52:26 UTC per status ID; accessed via reproduction.
+- **N43** [Public token-trending Telegram channel](https://t.me/s/pumpfunearlytrending) · Public Telegram feed. December 14 token names, metrics and links; source reporting, not verified returns.

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Community Is the Product · NPCsignals</title>
+<style>
+:root{color-scheme:dark;--base:#101716;--panel:#182422;--ink:#eff5eb;--soft:#b9c9c1;--lime:#c7ef86;--line:#40534b;--hyp:#f3c47b}
+*{box-sizing:border-box}body{margin:0;background:var(--base);color:var(--ink);font:16px/1.6 system-ui,sans-serif}main,header,footer{width:min(100% - 2rem,70rem);margin:auto}header{display:flex;justify-content:space-between;flex-wrap:wrap;padding:1rem 0;border-bottom:1px solid var(--line);gap:1rem}nav{display:flex;flex-wrap:wrap;gap:.5rem 1.1rem}a{color:var(--lime);text-underline-offset:.18em}a:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid var(--hyp);outline-offset:3px}h1,h2,h3{line-height:1.1}h1{font:clamp(3.3rem,9vw,7.5rem)/.92 Georgia,serif;letter-spacing:-.045em;max-width:11ch;margin:.35em 0}h2{font:clamp(2rem,5.5vw,3.15rem)/1.07 Georgia,serif;margin:0 0 .7rem}h3{margin-top:1.85rem}section{margin:3rem 0;scroll-margin:1rem}p{max-width:76ch;margin:.6rem 0 1rem}.hero{padding:clamp(2.5rem,7vw,5rem) 0;background:radial-gradient(ellipse at 85% 45%,#2d4431,transparent 65%);border-bottom:1px solid var(--line)}.hero p{font-size:clamp(1.13rem,4vw,1.45rem);max-width:43ch}.meta{color:var(--lime);font:1rem ui-monospace,monospace}small,.muted{color:var(--soft)}.buttons,.filters{display:flex;flex-wrap:wrap;gap:.65rem;margin:1rem 0}input,select,button{font:inherit;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:.35rem;padding:.4rem .65rem;max-width:100%}button{cursor:pointer}button[aria-pressed=true]{color:#152219;background:var(--lime)}.flows{padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,23rem),1fr));gap:.65rem;list-style:none}.flows[hidden]{display:none}.flow,details{background:var(--panel);border:1px solid var(--line);border-radius:.5rem;padding:.65rem .9rem}.flow.confirmed{border-left:4px solid var(--lime)}.flow.supported,.flow.unresolved{border-left:4px dashed var(--hyp)}.flow>div{display:flex;align-items:center;flex-wrap:wrap;gap:.45rem}.flow p{margin:.55rem 0 .2rem}.arrow{color:var(--hyp);font-size:1.4rem}.flow.confirmed .arrow{color:var(--lime)}details{margin:.55rem 0;scroll-margin:1rem}summary{cursor:pointer}summary span,.ref{font: .85rem ui-monospace,monospace;color:var(--lime)}details:target,li:target,tr:target{outline:2px solid var(--hyp);outline-offset:-2px}.scroll{overflow:auto;border:1px solid var(--line)}table{width:100%;min-width:37rem;border-collapse:collapse}th,td{padding:.4rem .62rem;text-align:left;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}li{margin:.5rem 0}footer{border-top:1px solid var(--line);padding:1rem 0 2rem}
+</style>
+<header><strong>NPCsignals</strong><nav aria-label="Sections"><a href="#network">Money flows</a><a href="#article">Article</a><a href="#claims">Claims</a><a href="#transactions">Receipts</a><a href="#sources">Sources</a></nav></header>
+<div class="hero"><main><div class="meta">MEME-002 · 14 DECEMBER 2026</div><h1>The Community Is the Product</h1><p>How memecoin platforms and promoters turn attention into fees, rewards and exits</p><small>Private review · Publication NO-GO</small></main></div>
+<main>
+<section id="network"><h2>Money flows and reported links</h2><p>Solid borders mark verified transfers or fees. Dashed borders mark attributed or unresolved connections. The addresses do not establish common ownership.</p>
+<div class="buttons" aria-label="Network views"><button data-view="funding" aria-pressed="true">Callouts and fees</button><button data-view="jason" aria-pressed="false">JASON chronology</button><button data-view="bridge" aria-pressed="false">MELANIA bridge</button><button data-view="leads" aria-pressed="false">Unresolved leads</button></div><div id="network-views">@NETWORK@</div></section>
+<section id="bridge"><h2>MELANIA cross-chain receipts</h2><p>The same endpoints transferred value in both directions. Amounts are in USDC.</p><div class="scroll" tabindex="0" aria-label="Scrollable bridge records"><table><thead><tr><th>Direction</th><th>USDC</th><th>Solana</th><th>Avalanche</th><th>Nonce</th></tr></thead><tbody>@BRIDGE@</tbody></table></div></section><section id="outcomes"><h2>Wallet outcomes</h2>@METRICS@</section>
+<section id="article"><h2>Article draft</h2><article>@ARTICLE@</article></section>
+<section id="allegations"><h2>Public allegations and responses</h2>@ALLEGATIONS@</section>
+<section id="claims"><h2>Evidence register</h2><div class="filters"><label>Search <input id="search" type="search"></label><label>Status <select id="status"><option value="">All</option><option>CONFIRMED</option><option>SUPPORTED</option><option>UNRESOLVED</option><option>CONTRADICTED</option></select></label></div><p class="muted" id="count" role="status"></p><div id="claim-list">@CLAIMS@</div></section>
+<section id="transactions"><h2>Finalized receipts</h2><div class="scroll" tabindex="0" aria-label="Scrollable Solana transaction register"><table><thead><tr><th>Receipt</th><th>UTC</th><th>Slot</th><th>Network fee (lamports)</th><th data-package>Evidence</th></tr></thead><tbody>@TRANSACTIONS@</tbody></table></div></section>
+<section id="sources"><h2>Sources</h2><ol>@SOURCES@</ol></section>
+<nav data-package aria-label="Downloads"><a href="CLAIM_REGISTER.csv">Claims CSV</a><a href="CASE_REGISTER.csv">Cases CSV</a><a href="data/transactions.csv">Solana receipts</a><a href="data/avalanche-transactions.csv">Avalanche receipts</a><a href="data/libra-era-bridge.csv">February bridge matches</a><a href="data/network-edges.tsv">Network edges</a><a href="METHODOLOGY.md">Methodology</a><a href="qa/MEME-002-quality-review.md">Quality review</a></nav>
+</main><footer>Document, not judge.</footer>
+<script>
+const choices=[...document.querySelectorAll('[data-view]')];
+const networks=[...document.querySelectorAll('[data-network]')];
+function show(view) {
+    choices.forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.view===view)));
+    networks.forEach(network=>network.hidden=network.dataset.network!==view);
+}
+choices.forEach(button=>button.addEventListener('click',()=>show(button.dataset.view)));
+show('funding');
+const filterText=document.querySelector('#search');
+const status=document.querySelector('#status');
+const cards=[...document.querySelectorAll('#claim-list details')];
+function filter(){
+    const query=filterText.value.trim().toLowerCase();
+    let count=0;
+    for(const card of cards){
+        card.hidden=!card.textContent.toLowerCase().includes(query)||(status.value!==''&&card.dataset.state!==status.value);
+        count+=Number(!card.hidden);
+    }
+    document.querySelector('#count').textContent=count+' claims shown';
+}
+function reveal(){
+    const item=document.getElementById(location.hash.slice(1));
+    if(!item?.matches('#claim-list details')) return;
+    if(item.hidden) {filterText.value='';status.value='';filter();}
+    item.open=true;item.scrollIntoView();
+}
+filterText.addEventListener('input',filter);status.addEventListener('change',filter);
+window.addEventListener('hashchange',reveal);filter();reveal();
+</script>
+</html>

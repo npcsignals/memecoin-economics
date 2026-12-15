@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Community Is the Product | NPCsignals</title>
+<style>
+:root{color-scheme:dark;--bg:#111713;--panel:#1c2720;--line:#405446;--ink:#f3f5ec;--mint:#caf58f;--warm:#f2bb7c}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,sans-serif}main,header,footer,.hero>div{width:min(100% - 2rem,69rem);margin:auto}header{display:flex;gap:.8rem;flex-wrap:wrap;justify-content:space-between;padding:1.15rem 0}nav{display:flex;flex-wrap:wrap;gap:.45rem 1rem}a{color:var(--mint);text-underline-offset:.16em}a:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--warm);outline-offset:3px}.hero{background:radial-gradient(ellipse at 75% 30%,#294435,transparent 70%);border-block:1px solid var(--line);padding:clamp(2.5rem,8vw,6rem) 0}h1{font:clamp(3rem,9vw,7rem)/.94 Georgia,serif;letter-spacing:-.045em;max-width:12ch;margin:.25em 0}h2{font:clamp(2rem,6vw,3.3rem)/1.1 Georgia,serif;margin:.2em 0}p{max-width:75ch}small{color:#c3d3c7}section{margin:3rem 0;scroll-margin:1rem}details{padding:.65rem .9rem;background:var(--panel);border:1px solid var(--line);border-radius:.4rem;margin:.6rem 0;scroll-margin:1rem}summary{cursor:pointer;font-weight:650}.graph ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,23rem),1fr));gap:.5rem}.graph li{padding:.35rem .65rem;border-left:4px dashed var(--warm);background:var(--bg)}.graph li.confirmed{border-left-style:solid;border-color:var(--mint)}.graph li p{margin:.2rem 0}.scroll{overflow:auto;border:1px solid var(--line)}table{width:100%;min-width:42rem;border-collapse:collapse}th,td{padding:.4rem .65rem;text-align:left;border-bottom:1px solid var(--line)}input,select{font:inherit;color:inherit;background:var(--panel);padding:.3rem .55rem;border:1px solid var(--line);max-width:100%}label{display:inline-block;margin:.5em 1em .5em 0}footer{padding:1rem 0;border-top:1px solid var(--line)}
+</style>
+<header><strong>NPCsignals</strong><nav aria-label="Sections"><a href="#article">Article</a><a href="#flows">Money flows</a><a href="#models">Revenue models</a><a href="#cases">Cases</a><a href="#claims">Evidence</a></nav></header>
+<div class="hero"><div><small>MEME-003 · 14 DECEMBER 2026 · PUBLICATION NO-GO</small><h1>The Community Is the Product</h1><p>How memecoin attention becomes subscription revenue, trading fees and rewards</p></div></div>
+<main>
+<section id="article"><h2>Article draft</h2><article>@ARTICLE@</article></section>
+<section id="flows"><h2>Money flows</h2><p>Solid lines show documented mechanisms or verified movements. Dashed lines show source-attributed or unresolved connections. Each edge carries its evidence status.</p>@FLOWS@</section>
+<section id="models"><h2>Revenue models</h2><div class="scroll" tabindex="0" aria-label="Scrollable revenue models"><table><thead><tr><th>Model</th><th>Payer</th><th>Recipient</th><th>Requires member profit?</th><th>Alignment or potential conflict</th></tr></thead><tbody>@REVENUE@</tbody></table></div></section>
+<section id="cases"><h2>Community cases</h2>@CASES@</section>
+<section id="claims"><h2>Evidence register</h2><label>Search <input id="search" type="search"></label><label>Status <select id="status"><option value="">All</option><option>CONFIRMED</option><option>SUPPORTED</option><option>UNRESOLVED</option><option>CONTRADICTED</option></select></label><p id="count" role="status"></p><div id="register">@CLAIMS@</div></section>
+<section id="sources"><h2>Sources</h2><ol>@SOURCES@</ol></section>
+<nav data-package><a href="CLAIM_REGISTER.csv">Claim register</a><a href="COMMUNITY_CASE_REGISTER.csv">Community cases</a><a href="TRANSACTION_REGISTER.csv">Transaction register</a><a href="data/reward-ledger.csv">Reward ledger</a><a href="data/wolf-funding.csv">WOLF receipts</a><a href="data/melania-bridge.csv">MELANIA bridge receipts</a><a href="data/libra-era-bridge.csv">LIBRA bridge receipts</a><a href="METHODOLOGY.md">Methodology</a></nav>
+</main><footer>Document, not judge.</footer>
+<script>
+const query=document.querySelector('#search');
+const statusFilter=document.querySelector('#status');
+const records=[...document.querySelectorAll('#register details')];
+function filter(){
+  const term=query.value.toLowerCase().trim();
+  let count=0;
+  for(const record of records){
+    record.hidden=(!record.textContent.toLowerCase().includes(term))||(statusFilter.value&&record.dataset.state!==statusFilter.value);
+    count+=Number(!record.hidden);
+  }
+  document.querySelector('#count').textContent=count+' claims shown';
+}
+function reveal(){
+  const row=document.getElementById(location.hash.slice(1));
+  if(!row?.matches('#register details'))return;
+  if(row.hidden){query.value='';statusFilter.value='';filter();}
+  row.open=true;row.scrollIntoView();
+}
+query.addEventListener('input',filter);statusFilter.addEventListener('change',filter);
+window.addEventListener('hashchange',reveal); filter();reveal();
+</script>
+</html>

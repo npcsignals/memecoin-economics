@@ -1,0 +1,43 @@
+N01	Pump callout terms	https://wallet.preview.pump.fun/docs/callout-reward-terms	Operator terms	Internal activity metrics and prohibited conduct
+N02	Pump caller earnings documentation	https://docs.pump.fun/caller-earnings/	Operator API docs	Attributed buyers and reward categories
+N03	BlockPinned December 14 callout analysis	https://terminal.blockpinned.com/en/analysis/20261214-pump-pumpfun-paid-users-more-in-rewards-than-it-earned-from-helping-people-launch-coins/	Investigator report	Funding receipts and eight reward-day cohorts
+N04	December 5 funding receipt	https://solscan.io/tx/5AWS8eEMFHRkK1kJk85hTCWm1NTypQGrVceL5XenUk9FgZonnuo5SvP6aVutEfciHbQgFt6uY8zi3a1W3tuk7C7y	Explorer	USDC source and recipient
+N05	December 10 funding receipt	https://solscan.io/tx/2XJ4G7BPFLLrCx6sKpdsbFhfuwVHb5A8GUtEeGqpc5KpFhMfTh9K7oGJweSRysWygLCuc5DuqfNErvsq4inWZjww	Explorer	USDC source and recipient
+N06	Pump public Telegram feed	https://t.me/s/PumpFun	Public operator channel	Reward and contest publicity
+N07	PumpBubble callout leaderboard	https://pumpbubble.fun/kols	Live community dashboard	Selected earners and market-cap proxies
+N08	December 1 callout allegation report	https://pumpfunnews.com/news/pump-fun-callout-rewards-debate-what-the-terms-say.html	Indexed reporting	Full retrospective transcription; original X body unavailable directly
+N09	Daumen allegation thread	https://www.teapawt.net/bubblemaps/status/2123464351785087045	X mirror	November 19; repeated side-wallet claim
+N10	JASON coverage and links to original posts	https://cointelegraph.com/news/jason-derulo-sold-token-after-saying-he-wouldnt-bubblemaps	Secondary with primary links	Promotion and public reaction
+N11	JASON contract post reference	https://x.com/jasonderulo/status/1804936436195754144	Primary link via reporting	Creation time from X status ID; body not independently retrieved
+N12	Hurlock document 274	https://docs.justia.com/cases/federal/district-courts/new-york/nysdce/1:2025cv03891/642202/274	Federal court opinion	Dismissal and denial of leave
+N13	Hurlock document 275	https://docs.justia.com/cases/federal/district-courts/new-york/nysdce/1:2025cv03891/642202/275	Federal clerk judgment	September 30 disposition
+N14	Argentina PIA public statement	https://www.mpf.gob.ar/pia/la-procuraduria-de-investigaciones-administrativas-presento-dos-recursos-en-el-marco-de-la-causa-libra/	Official prosecutorial statement	October dismissal and two December 9 filings
+N15	Argentina PIA complaint	https://www.mpf.gob.ar/pia/files/2026/12/Recurso-de-queja-causa-Libra-9-12-1.pdf	Official filing	Challenge to denial of appeal, not judgment
+N16	Argentina PIA appeal	https://www.mpf.gob.ar/pia/files/2026/12/Recurso-de-apelacion-causa-Libra-9-12-26.pdf	Official filing	December 9 request, not adjudication
+N17	Investor standing appeals coverage	https://noticiasargentinas.com/politica/casacion-declaro-inadmisibles-los-recursos-de-los-querellantes-excluidos-de-la-causa--libra_a6b1c3d2107e95c9cb819585a	Reporting	December 11, separate appellants and procedural issue
+N18	Bitquery LIBRA disposition trace	https://bitquery.io/investigations/libra-case-dismissed	Vendor analysis	Frozen addresses and later conversions; Argentine status superseded in part
+N19	WOLF historical map	https://v2.bubblemaps.io/map?address=7zGKV7JTuVkpB2ERadfjxjHu2GwzLd1M7FzXLN82B1jK&chain=solana	Interactive investigation map	Exact mint, vendor attribution
+N20	BONK paper	https://bonk.sfo3.cdn.digitaloceanspaces.com/docs/BONK-Paper.pdf	Project paper	Airdrop description and allocations
+N21	BONK SEC-hosted issuer disclosure	https://www.sec.gov/Archives/edgar/data/1771146/000199937126001911/R4.htm	Issuer filing, not SEC finding	50% reported distribution
+N22	Osprey BONK Trust annual report	https://www.otcmarkets.com/file/company/financial-report/496140/content	Trust report	52% labelled initial airdrop
+N23	Bubblemaps loss analysis	https://blog.bubblemaps.io/1-7m-traders-lost-5-8b-on-trump-tokens-trump-melania-and-wlfi/	Investigator report	Selected token set and estimated wallet outcomes
+N24	Hurlock proposed pleading	https://ismg-cdn.nyc3.cdn.digitaloceanspaces.com/asset_files/external/govuscourtsnysd6422022051.pdf	Plaintiff filing mirror	Alleged repeat funding, paragraphs 132 to 138; stipulations not inferred
+N25	Pump 4 December announcement	https://x.com/Pumpfun/status/2128912647076856158	Primary permalink via investigator	Date decoded from status ID; body indirect
+N26	Cofounder 12 December statement	https://x.com/a1lon9/status/2131839825468887241	Primary permalink via investigator	Date decoded from status ID; body indirect
+N27	Solana mainnet JSON-RPC	https://api.mainnet-beta.solana.com	Finalized ledger access	Archived request and response pairs
+N28	PumpSwap program IDL	https://github.com/pump-fun/pump-public-docs/blob/main/idl/pump_amm.json	Protocol IDL	Instruction and swap event layouts
+N29	JASON market token registry	https://solanaterminal.com/solana/token/jason/6SUryVEuDz5hqAxab6QrGfbzWvjN8dC7m29ezSvDpump	Market registry	Exact symbol candidate; chain validation on select receipts
+N30	MELANIA token registry	https://dextrading.com/tokens/solana/FUAfBo2jgks6gB4Z4LfZkqSZgzNucisEHqnNebaRxM1P	Market registry	Mint and reported creator
+N31	Solana data availability	https://www.bitquery.io/datastore/datasets/pumpfun	Vendor data dictionary and catalog	Public descriptions and commercial complete download
+N32	PumpBubble Cupsey profile	https://pumpbubble.fun/kol/cupsey	Public dashboard	Selected leaderboard view with mutable totals
+N33	Public Callout feed observations	https://pumpbubble.fun/	Public dashboard	Examples only; app observations are not causality
+N34	Public Aguilar docket index	https://www.open-public-records.com/court/new-york-26811277.htm	Docket feed mirror	Entry 190 metadata, not answer text
+N35	Circle CCTP V1 domain map	https://developers.circle.com/cctp/v1/supported-domains	Protocol documentation	Avalanche domain 1 and Solana domain 5
+N36	Circle CCTP V1 wire format	https://developers.circle.com/cctp/v1/message-format	Protocol documentation	Header and token-message fields
+N37	Circle Solana burn instruction	https://github.com/circlefin/solana-cctp-contracts/blob/master/programs/token-messenger-minter/src/token_messenger/instructions/deposit_for_burn.rs	Protocol implementation	Source instruction order and mint recipient
+N38	Avalanche C-Chain JSON-RPC	https://api.avax.network/ext/bc/C/rpc	Chain node	Transaction calldata and event logs
+N39	Avalanche January 19 source transfer	https://snowtrace.io/tx/0x8e5d331d2f2151774a813e30c0d5fd47648b4ff8e3cac201a56cf9a44058eff8	Explorer	40,000 USDC outbound CCTP message
+N40	TRM Labs LIBRA trace	https://www.trmlabs.com/resources/blog/the-libra-affair-tracking-the-memecoin-that-launched-a-scandal-in-argentina	Investigator report	LIBRA mint and public promotion
+N41	Argentine parliamentary question	https://www3.hcdn.gob.ar/dependencias/secparl/dgral_info_parlamentaria/dip/informes/INFORME145JGM.pdf#page=1273	Parliamentary record	Question states a local-time anchor of 19:01 on February 14
+N42	Morsy original Callout allegation permalink	https://x.com/morsyxbt/status/2127294668866216363	X primary permalink via full news transcription	30 November 06:52:26 UTC per status ID; accessed via reproduction
+N43	Public token-trending Telegram channel	https://t.me/s/pumpfunearlytrending	Public Telegram feed	December 14 token names, metrics and links; source reporting, not verified returns

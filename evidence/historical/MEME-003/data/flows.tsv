@@ -1,0 +1,17 @@
+view	from	to	amount	status	evidence
+Callout funding	Immediate funding address	Reported distributor	5m + 3m USDC	CONFIRMED	E306
+Callout funding	One other immediate source	Reported distributor	1,802.028508 USDC across four selected credits	CONFIRMED	E321
+Callout funding	Reported distributor	19 sampled addresses	1,150.018248 USDC in verified outflows	CONFIRMED	E321
+Callout funding	App fee source	Reported distributor	1.18m USDC, publisher cohort	SUPPORTED	E307
+Callout funding	Follower trading loss	Specific reward	Unquantified	UNRESOLVED	E320
+Bridge routes	Avalanche address	MELANIA trading wallet	40,000 USDC	CONFIRMED	E310
+Bridge routes	MELANIA trading wallet	Same Avalanche address	2.4m USDC in four separate settlements	CONFIRMED	E310
+Bridge routes	Same Avalanche address	Six Solana owners	3,903,673 USDC in seven later messages	CONFIRMED	E311
+Bridge routes	Three pre-funded wallets	LIBRA purchases	1.6m USDC, same reported promotion minute	CONFIRMED	E311
+Bridge routes	Same Avalanche address	WOLF signer	Upstream path unverified	UNRESOLVED	E316
+Bridge routes	Immediate Solana payer	WOLF mint signer	25 SOL before issuance	CONFIRMED	E322
+Community incentives	Member	Alpha-group operator	Advertised paid access	CONFIRMED	E301
+Community incentives	Trader	Referrer or community program	Eligible portion of execution fee	CONFIRMED	E303
+Community incentives	Trader	Creator and infrastructure	Separately charged trade fees	CONFIRMED	E304
+Community incentives	Eligible reward distributor	Caller	Discretionary activity-based USDC rewards	CONFIRMED	E302
+Community incentives	Project and community	Recipients and public causes	Historical distribution channels	SUPPORTED	E313

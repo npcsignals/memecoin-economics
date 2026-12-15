@@ -1,0 +1,21 @@
+# Case notes
+
+## K01 — Closed trade pairs
+
+Bitquery identifies the four signatures for a June 10, 2026 trade example. The case uses exact on-chain token quantity rather than the vendor's minute-priced USD estimates. The four trade transactions credit and debit matching lots of one mint, with two native balance round trips. The first returned 0.064754020 SOL after the change in the wallet's native balance. The second returned -0.265312473 SOL. Finalized network fees total 0.000060 SOL and are already within the native balance result. The calculation neither prices residual inventory outside these transactions nor accounts for costs paid in separate transactions. Funding history and exposure to a specific promoter were outside this matched-lot control.
+
+## K02 — Funding and disputed attribution
+
+The only transaction directly cited by Sahil Files entry 20 is TX5. It is a simple June 25, 2024 system transfer with no token leg in that transaction. TX8 and TX7 trace a May 31 inflow and an onward transfer. The difference is 5,001 lamports, while TX7 records a 5,008 lamport fee. Near-equal amounts plus same-day sequencing support a passage of funds but do not label the sending organization or customer. TX6 is a 30 lamport recipient interaction and does not establish a business relationship. On June 25 TX5 and TX12 total 504.510395965 SOL. TX10 sent 377.429800000 SOL to a different address before TX12 arrived. TX9 is an additional inflow from the same address that sent TX12. The matching subtotal is therefore one possible grouping and cannot establish that those two transfers funded TX10. The CSV records further transfers separately. No independently timed MOTHER or JASON promotional post was authenticated to minute precision. Approximate press dates are insufficient for a trade-before-promotion conclusion. The 129 SOL allegation and promotional consideration remain open.
+
+## K03 — Repeated paths reported by Bubblemaps
+
+S18 identifies Solana address P5tb4T6SBVQaM3BAoGfpVudLtTdecqjsh4KV9ESAhKg and EVM address 0xcEAeFb5BEC983Fd10e324d7e6F5457507BA006e2. It reports creator GtdNPb transferred 10m MELANIA to 7Wk1Vr and gives two paths into the creator neighborhood. It reports three funding amounts for early LIBRA accounts: $500k, $500k and $2.18m, which sum to $3.18m in reported funding. That is distinct from its reported profits and liquidity removals, neither independently calculated here. S19 reports a March 8, 2025 public WOLF promotion and an indirect funding chain. It links a historical holder map. The reported clusters are investigative groupings. A CCTP message-level match, wrapper and service checks, inclusion of all costs, time-stamped original posts and independent bridge capture would be required for stronger economic or person-level claims. Reuters records Milei's response. S18 describes the investigators' interview with Davis and his reported involvement in MELANIA.
+
+## K04 — Arena and comparable wallet patterns
+
+S12 reports transfers from the apparent seller to the dominant buyer before trading, buyer concentration around 99%, liquidity entry and withdrawal by the creator, and a subsequent transfer to the creator. Using its rounded figures, $4.86m of reported dominant-buyer inflows is approximately the same order of magnitude as $4.92m of gross seller outflows. These are two pool-side measures and cannot simply be added or equated to net profit. The direct PumpSwap listing skipped the canonical curve. The repeated classification across multiple wallet-token positions is conditional on Bitquery’s rule. Lending, shared treasury or market-making agreements are alternative possibilities in the absence of verified account ownership and contracts.
+
+## K07 — December policy activation
+
+B0-1 is finalized at 21:00:13 UTC on 4 December 2026. The activation transaction logs the Pump program setter. Its inner instruction begins with the official IDL discriminator and its remaining eight little-endian bytes decode to 100 basis points. The further public receipts listed by BlockPinned illustrate examples from its analysis. A receipt check confirms execution for each included snapshot. It does not independently reproduce all fee-routing or aggregate buyback calculations from the source.

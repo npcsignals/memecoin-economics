@@ -1,0 +1,6 @@
+index.html 360px: anchors, filters, eight images, downloads, focus and page width pass
+index.html 768px: anchors, filters, eight images, downloads, focus and page width pass
+index.html 1440px: anchors, filters, eight images, downloads, focus and page width pass
+MEME-004-preview.html 360px: anchors, filters, eight images, downloads, focus and page width pass
+MEME-004-preview.html 768px: anchors, filters, eight images, downloads, focus and page width pass
+MEME-004-preview.html 1440px: anchors, filters, eight images, downloads, focus and page width pass

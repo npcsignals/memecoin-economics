@@ -1,0 +1,6 @@
+id,classification,claim,source_ids,scope
+E316,UNRESOLVED,"Confirmed January and February address paths prove common beneficial ownership, a private group or WOLF financing.",S18 S19 N19 N27 N38,"Funding and control differ. Exact WOLF mint observed, full funding route remains incomplete."
+E317,UNRESOLVED,Arena's cited proceeds are a verified net gain from outside community demand.,P16,"No independently matched public mint, pool, inventory and receipts. Dominant-buyer and gross/profit distinctions preserved."
+E319,CONFIRMED,Argentina's PIA filed two December challenges; the US Hurlock order and limited Aguilar ruling are separate.,N12 N13 N14 N15 N16 S21 N34 P19,"Filings state positions, not a novel merits finding; updated complete dockets remain unavailable."
+E320,UNRESOLVED,The proportion of community losses attributable to coordinated private promotion is measurable here.,P01 P04 P05 N23 N27 P16,"Economic incentives and selected cash transfers survive. Member outcomes, exposure and appropriate counterfactuals are missing."
+E322,CONFIRMED,A 25 SOL transfer credited the WOLF mint signer before the mint was initialized and first supplied.,N27 P15,The transfer is the earliest observed signer funding in the returned address history. The wider service and cross-chain chain requires separate proof.

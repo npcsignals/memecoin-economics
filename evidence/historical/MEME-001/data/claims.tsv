@@ -1,0 +1,44 @@
+C01	CONFIRMED	DOGE launched in December 2013; the project records early Reddit tipping.	S01 S36	Project history; cultural examples are illustrative.
+C02	CONFIRMED	SHIB originated as an Ethereum token in 2020.	S02	Project dates; not a claim about subsequent ownership.
+C03	SUPPORTED	PEPE predates Pump and reporting records a large 2023 multisig outflow.	S03 S04	Outflow report; exact ownership and legal characterization excluded.
+C04	CONFIRMED	A 2019 study documented 412 coordinated Telegram events in 2018–19.	S27	Crypto-wide prior art, not a memecoin market census.
+C05	CONFIRMED	Pump.fun arrived in 2024 and standardized immediately tradable curve launches without separately seeded liquidity.	S04 S05	Market history plus protocol docs; historical rule versions vary.
+C06	SUPPORTED	CoinGecko reports daily category volume averaging USD 1.1bn in 2023 and USD 9.7bn in 2024.	S04	Rounded, vendor-defined category; no attribution of growth to one platform.
+C07	SUPPORTED	Bitquery tracked 11.5m newly traded Solana tokens and assigned 78% to Pump.fun in Nov 2025–early Oct 2026.	S07	First-trade denominator and incomplete block coverage.
+C08	SUPPORTED	Bitquery found 79% of observed Pump tokens stopped after launch day and about 1 in 58 graduated.	S07	Observed activity, not permanent death or market depth.
+C09	SUPPORTED	Separate studies reported 0.198% as a fast-regime lower bound on 24h and 1.91% within 7d for different launch cohorts.	S08 S09	Preprint tracker reliably saw completions within roughly six minutes; no trend inference.
+C10	CONFIRMED	The 7 December fee schedule lists 0.30% creator and 0.95% protocol fees on standard SOL/USDC curves and a separate Block0 rule.	S06 S37	Published schedule; not an execution-time quote.
+C11	CONFIRMED	BONKbot documents a 1% successful-swap fee; Jito documents atomic transaction bundles.	S14 S15	Distinct products; neither establishes abusive use.
+C12	SUPPORTED	Pump graduation can reduce exposure to unilateral removal of canonical launch liquidity.	S05 S07	Protocol LP burn and vendor sample; direct pools and price risk differ.
+C13	SUPPORTED	Multiple reported series show fewer noncreator Block0 buys after the fee.	S16 S06 S38 S39	Before/after observation and possible substitution; no causal estimate.
+C14	UNRESOLVED	The Block0 fee materially reduced all early coordinated buying.	S16 S06 S38	Reported activity may shift to Block1; omit claims about latest rate.
+C15	SUPPORTED	Bitquery reported 74% negative wallet outcomes, USD 269m net loss and 56% of gains to the top 1% in ten selected weeks.	S10	Ordinary-wallet filters, SOL trade universe, unsold inventory valued at zero.
+C16	UNRESOLVED	The market-wide share of human traders losing money is known.	S10 S11	Wallet/person mismatch; April estimates disagree.
+C17	CONFIRMED	CoinGecko reports 73.3% April 2026 positive wallets and Bitquery reports 27% in its attempted replication.	S10 S11	Confirmed as published reports, not validated population parameters.
+C18	SUPPORTED	Bitquery classified ~26% of USD 752.5m in selected large tracker wins as trade profit and ~51% as transfer-led.	S12	Selected wallet-token positions; no transaction fee deduction.
+C19	SUPPORTED	Bitquery reports a recurring dominant-buyer and linked-transfer pattern including Arena.	S12 S13	Heuristic, funding can reflect credit or treasury activity; no ownership inference.
+C20	CONFIRMED	Four finalized transactions for one wallet and mint sum to a native SOL movement of -0.200558453 SOL.	S10 S34	TX1–TX4 matched token lots; native cash change includes rent movements and costs in those transactions.
+C21	CONFIRMED	A June 25 transaction linked by Sahil Files records a 336.161625300 SOL system transfer.	S17 S34	TX5; one linked transaction, no characterization of the operator or purpose.
+C22	UNRESOLVED	Sahil Arora paid Ansem to promote MOTHER or the JASON-linked transfers were promotion payments.	S17 S33 S34	Ansem denial reported; no signed attribution, agreement or complete payout ledger.
+C23	SUPPORTED	Bubblemaps reports recurring cross-chain wallet paths around MELANIA, LIBRA and WOLF.	S18 S19 S20	Reported trace and response; independent full bridge reconstruction unavailable.
+C24	UNRESOLVED	The same beneficial owner controlled all linked wallets or directed every promotion.	S17 S18 S19 S20	Funding graphs and timing do not identify beneficial ownership and contracts.
+C25	CONFIRMED	An August 2026 order narrowed Aguilar v. Baton, retaining certain RICO claims at pleading stage.	S21 S22	Counts I–II only for Carnahan and Okafor against Baton and three founders; no merits judgment in the reviewed order.
+C26	CONFIRMED	DOJ records guilty pleas and sentencing in separate crypto wash-trading prosecutions.	S25 S26	CLS Global and MyTrade; the outcomes do not establish liability in launchpad cases.
+C27	CONFIRMED	SEC staff issued a limited U.S. statement on meme coins; Commissioner Crenshaw separately objected.	S23 S24	Staff position lacks legal force; fact-dependent scope.
+C28	SUPPORTED	Attention and social cues affect behavior in other empirical settings.	S28 S29 S30	Stocks, ratings and FOMO research; no memecoin causal estimate.
+C29	UNRESOLVED	Group loyalty or FOMO caused identifiable buyers to trade or lose in the selected episodes.	S08 S28 S29 S30	No participant-level motives, impressions or counterfactual.
+C30	CONTRADICTED	Coordinated crypto speculation only appeared after Pump.fun.	S27	Pre-2024 counterexample; does not measure the earlier memecoin sector.
+C31	SUPPORTED	Parts of the ecosystem industrialized launch, distribution and monetization.	S05 S06 S07 S12 S13 S14 S15 S27	Infrastructure and repeated patterns; neither market-wide prevalence nor causal substitution is established.
+C32	UNRESOLVED	Pump.fun caused a sector-wide replacement of community speculation by extraction.	S04 S07 S10 S11 S12 S27	No harmonized pre/post panel or causal design.
+C33	CONTRADICTED	The single Sahil Files-linked hash is itself a 504.5 SOL or a 377.43 SOL transfer.	S17 S34	TX5 is 336.161625300 SOL; reported aggregates could involve other transactions.
+C34	SUPPORTED	Recent Bubblemaps posts republished 2025 traces and discussed supply risk during the December review window.	S18 S19 S32	Publication date and incident date kept separate; claims about Trump-token losses excluded from findings.
+C35	UNRESOLVED	Referral commissions, alpha memberships and private promotional contracts can be sized across the sector.	S14 S17 S21 S31 S40 S41	Revenue channels are distinguishable; consolidated records are unavailable.
+C36	CONFIRMED	The TX5 recipient took in 99.064439440 SOL from the same source on May 31 and sent 99.064434439 SOL onward later that day.	S17 S34	TX7–TX8; corroborates approximately 99.06 SOL at address level and does not validate identity or purpose.
+C37	CONFIRMED	The June 25 address history includes a 377.429800000 SOL onward transfer and a pair of inflows summing to 504.510395965 SOL.	S17 S34	TX5 plus TX12 matches the rounded allegation; TX9 is a further 41.869088799 SOL inflow, and TX12 follows TX10. No reconstruction of payment purpose or source customer.
+C38	SUPPORTED	PumpData reported 2,129.54 SOL in Block0 fees on 147,479 SOL-curve trades in week one.	S38 S39	Source-reported gross charge, not net incremental revenue or uniform buyback allocation.
+C39	CONFIRMED	Pump and BONKbot publish terms linking referral revenue to qualifying users’ trades.	S40 S41	Variable platform share at Pump, distinct rules across BONKbot products; terms are not payout totals.
+C40	SUPPORTED	The Pump.fun graduation preprint found Telegram-link presence associated with faster observed completion.	S08	Cox model for fast completion and metadata links; creator effort and buying activity may confound association.
+C41	CONTRADICTED	The 4,338 graduations and 655,770 launches reported by Marino et al. imply a graduation rate of 0.63%.	S42 S08	Division gives about 0.6615%; source may have used another denominator, which is not established here.
+C42	CONFIRMED	The finalized Dec 4 activation receipt invokes the Pump Block0 tax setter with 100 basis points.	S34 S39 S43	B0-1 at 21:00:13 UTC; confirms that instruction argument, not the effective rate in every subsequent trade.
+C43	SUPPORTED	PumpData reports 15.39m Pump.fun launches and 204,606 graduations from March 2025 to partial October 2026.	S45 S07	Counts use different range and creation/first-trade denominators; do not combine them.
+C44	SUPPORTED	BlockPinned's December 14 dashboard separates November revenue from buybacks and tracks PUMP supply changes independently.	S44 S31	Source-reported aggregation of three products; November gross definition and revenue scope cannot be replaced by creation-block fees.

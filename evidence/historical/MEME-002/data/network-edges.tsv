@@ -1,0 +1,14 @@
+id	source_node	destination_node	relationship	status	amount	evidence	limit
+E01	6LY1 intermediary	BNrYN payout owner	USDC funding	CONFIRMED	5000000 USDC	pay-in-1	No exchange-client attribution
+E02	6LY1 intermediary	BNrYN payout owner	USDC funding	CONFIRMED	3000000 USDC	pay-in-2	Same immediate owner as E01
+E03	App fee receipts	Batched Callout recipients	Reward financing	SUPPORTED	See contemporary report	N02 N03 N26	No payment-by-trader attribution
+E04	PumpSwap pool owner flow	Creator vault	Programmed swap fee	CONFIRMED	0.015279866 SOL	TX1 TX2 TX3 TX4	Fee allocation; no personal identity or subsequent withdrawal inferred
+E05	DQ5 wallet	3bzb intermediate	June 25 transfer	CONFIRMED	336.161625300 SOL	TX5	Unknown purpose
+E06	771z wallet	3bzb intermediate	June 25 transfer	CONFIRMED	41.869088799 SOL	TX9	Same immediate source as E08
+E07	3bzb intermediate	AVAZ wallet	June 25 onward transfer	CONFIRMED	377.429800000 SOL	TX10	No consideration evidence
+E08	771z wallet	3bzb intermediate	Later June 25 transfer	CONFIRMED	168.348770665 SOL	TX12	374 seconds after E07
+E09	P5tb Solana address	0xcEA EVM address	CCTP return route	CONFIRMED	2400000 USDC	mel-ata-006 mel-ata-005 mel-ata-004 mel-ata-003 N38	Four verified mints on Avalanche; no owner inference
+E10	0xcEA EVM address	LIBRA-traced wallets	Verified February funding to six Solana addresses	CONFIRMED	3903673 USDC	libra-action-096-sol-00 libra-action-098-sol-00 libra-action-100-sol-00 N38	Two exact reported prefix matches; recipient ownership and use of all funds are open
+E11	0xcEA EVM address	WOLF-traced wallets	Cross-launch funding hypothesis	UNRESOLVED	Source reported	S19 N19	Map and prefix leads only
+E12	Arena apparent winner	Arena dominant buyer	Prior transfer / loop hypothesis	UNRESOLVED	More than 10000 SOL reported	S12	Exact signer, verified mint and receipts unavailable
+E13	0xcEA EVM address	P5tb Solana address	CCTP initial funding	CONFIRMED	40000 USDC	mel-ata-012 N39	The exact payload matches both chain records

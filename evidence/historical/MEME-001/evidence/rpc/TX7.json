@@ -1,0 +1,103 @@
+{
+  "jsonrpc": "2.0",
+  "result": {
+    "blockTime": 1717159678,
+    "meta": {
+      "computeUnitsConsumed": 450,
+      "err": null,
+      "fee": 5008,
+      "innerInstructions": [],
+      "logMessages": [
+        "Program 11111111111111111111111111111111 invoke [1]",
+        "Program 11111111111111111111111111111111 success",
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success"
+      ],
+      "postBalances": [
+        10084992,
+        99064434439,
+        1,
+        1
+      ],
+      "postTokenBalances": [],
+      "preBalances": [
+        99074524439,
+        0,
+        1,
+        1
+      ],
+      "preTokenBalances": [],
+      "rewards": [],
+      "status": {
+        "Ok": null
+      }
+    },
+    "slot": 269039391,
+    "transaction": {
+      "message": {
+        "accountKeys": [
+          {
+            "pubkey": "3bzbmH78ceeg8fn4MKpB5jjv51SZVPCQ59f7ZWbE1uUs",
+            "signer": true,
+            "source": "transaction",
+            "writable": true
+          },
+          {
+            "pubkey": "7Fw4ame77iT3nETxxCyBig6LCh1yu28U189R1YiM25Pw",
+            "signer": false,
+            "source": "transaction",
+            "writable": true
+          },
+          {
+            "pubkey": "11111111111111111111111111111111",
+            "signer": false,
+            "source": "transaction",
+            "writable": false
+          },
+          {
+            "pubkey": "ComputeBudget111111111111111111111111111111",
+            "signer": false,
+            "source": "transaction",
+            "writable": false
+          }
+        ],
+        "instructions": [
+          {
+            "parsed": {
+              "info": {
+                "destination": "7Fw4ame77iT3nETxxCyBig6LCh1yu28U189R1YiM25Pw",
+                "lamports": 99064434439,
+                "source": "3bzbmH78ceeg8fn4MKpB5jjv51SZVPCQ59f7ZWbE1uUs"
+              },
+              "type": "transfer"
+            },
+            "program": "system",
+            "programId": "11111111111111111111111111111111",
+            "stackHeight": 1
+          },
+          {
+            "accounts": [],
+            "data": "3H1G1yA28R4j",
+            "programId": "ComputeBudget111111111111111111111111111111",
+            "stackHeight": 1
+          },
+          {
+            "accounts": [],
+            "data": "GLYF3m",
+            "programId": "ComputeBudget111111111111111111111111111111",
+            "stackHeight": 1
+          }
+        ],
+        "recentBlockhash": "9o3WC8x1b9Yv5qZ5A221n6kHZpe34gu42794eUf7jwfK"
+      },
+      "signatures": [
+        "3Jqew9tADWwCXXof9vejbn9u5fvnkaWswMzonBBFYwrzvyF7HG9RzYE6mjwk4L731oJFVeFBhtdrV9Duiqc6Grva"
+      ]
+    },
+    "transactionIndex": 263,
+    "version": "legacy"
+  },
+  "id": "TX7"
+}

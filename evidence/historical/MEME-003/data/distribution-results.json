@@ -1,0 +1,20 @@
+{
+  "positive_wallet_rows": 1074345,
+  "negative_wallet_rows": 1743400,
+  "total_nonzero_rows": 2817745,
+  "positive_share_pct": "38.13",
+  "reported_gain_usd": 5909845767,
+  "reported_loss_usd": 5747731551,
+  "above_100k_positive_rows": 5805,
+  "above_100k_share_nonzero_pct": "0.21",
+  "at_least_100k_concentration_pct": "79.49",
+  "million_gain_concentration_pct": "55.86",
+  "median_signed_outcome_bin": "loss greater than zero and less than 1000 USD",
+  "verified_wallets": 1,
+  "verified_round_trips": 2,
+  "positive_round_trips": 1,
+  "median_round_trip_lamports": "-99357026.5",
+  "control_threshold_note": "0.1 SOL significant-profit threshold for this worked example only",
+  "verified_significant_round_trips": 0,
+  "amount_basis": "vendor combines realized and mark-to-market losses; first-party two-trade result pertains to one wallet"
+}

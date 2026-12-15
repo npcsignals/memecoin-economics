@@ -1,0 +1,45 @@
+S01	Dogecoin history and early tipping	https://dogecoin.com/dogepedia/articles/history-of-dogecoin/	Project history	Launch and community use
+S02	SHIB token	https://shib.io/tokens/shib	Project account	Late-2020 Ethereum origin
+S03	PEPE incident disclosures	https://app.blockworks.com/projects/pepe/disclosures	Secondary	Contract and August 2023 multisig incident
+S04	State of Memecoins 2025	https://www.coingecko.com/research/publications/state-of-memecoins-2025	Vendor research	Category market volume and value
+S05	Pump public program documentation	https://github.com/pump-fun/pump-public-docs/blob/main/docs/PUMP_PROGRAM_README.md	Protocol documentation	Curve and canonical migration
+S06	Pump fee schedule	https://pump.fun/docs/fees	Operator documentation	Snapshot dated 7 December 2026
+S07	Bitquery launch and survival study	https://bitquery.io/investigations/solana-launchpad-year	Vendor research	2025–26 Solana archive, coverage gaps
+S08	Pump.fun Graduation Regime Windows	https://arxiv.org/abs/2607.02823	Preprint	Effective visibility around six minutes and social-presence association
+S09	Bitquery late-November launch cohort	https://www.bitquery.io/blog/pump-fun-api-new-token-listener	Vendor research	Seven-day cohort
+S10	Bitquery wallet outcome study	https://www.bitquery.io/investigations/solana-memecoin-traders-lose-money	Vendor research	SOL cash outcome, selected weeks and matched sample
+S11	CoinGecko April wallet outcomes	https://www.coingecko.com/research/publications/pump-fun-traders-are-making-a-comeback	Vendor research	USD monthly realization proxy
+S12	Bitquery large wins investigation	https://www.bitquery.io/investigations/who-got-rich-on-pumpfun	Vendor research	Wallet-token outliers and transfer heuristic
+S13	Bitquery early buys and bundles	https://bitquery.io/investigations/pump-fun-snipers-bundles	Vendor research	Launch-order analysis and inferred groups
+S14	BONKbot fee structure	https://docs.bonkbot.io/fee-structure	Operator documentation	Successful swaps and trading rewards
+S15	Jito bundle documentation	https://github.com/jito-labs/jito-docs/blob/main/docs/source/lowlatencytxnsend.md	Operator documentation	Ordered atomic transaction bundles
+S16	SolanaFloor Block0 follow-up	https://solanafloor.com/news/one-week-pumps-block0-fee-bundlers-shifted-block1	Trade press	Operator and third-party estimates, Jito subsidiary
+S17	Sahil Files public timeline	https://www.sahilfiles.fun/timeline	Third-party archive	Entries 17–20 and 22–23, attributed claims and replies
+S18	Bubblemaps MELANIA/LIBRA reconstruction	https://blog.bubblemaps.io/melania-coin-melania-the-onchain-trail-linking-it-to-libra/	Investigator report	2026 retrospective on 2025 events and wallet links
+S19	Bubblemaps WOLF reconstruction	https://blog.bubblemaps.io/wolf-how-the-libra-creator-tried-to-hide-his-next-token/	Investigator report	Historical trace and promotion references
+S20	Milei response	https://www.reuters.com/world/americas/argentinas-opposition-threatens-impeachment-trial-after-milei-touts-crypto-coin-2025-02-16/	Reporting	Promotion and stated lack of project details
+S21	Aguilar v. Baton opinion and order	https://law.justia.com/cases/federal/district-courts/new-york/nysdce/1:2025cv00880/635992/184/	Court document mirror	Docket 184, conclusion and allegations
+S22	Aguilar public docket feed mirror	https://www.open-public-records.com/court/new-york-26811277.htm	Docket mirror	Answer listing, entry 190
+S23	SEC staff statement	https://www.sec.gov/newsroom/speeches-statements/staff-statement-meme-coins	Regulator staff views	Scope and lack of legal force
+S24	Commissioner Crenshaw response	https://www.sec.gov/newsroom/speeches-statements/crenshaw-response-staff-statement-meme-coins-022725	Regulator dissent	Fact-specific objections
+S25	CLS Global sentencing	https://www.justice.gov/usao-ma/pr/cryptocurrency-financial-services-firm-sentenced-cryptocurrency-wash-trading	DOJ	Disposition in separate market-making case
+S26	MyTrade sentencing	https://www.justice.gov/usao-ma/pr/founder-cryptocurrency-financial-services-firm-mytrade-sentenced-market-manipulation-and	DOJ	Sentencing and admitted conspiracy
+S27	Xu and Livshits	https://www.usenix.org/conference/usenixsecurity19/presentation/xu-jiahua	Peer-reviewed conference	Pre-Pump Telegram coordination
+S28	Barber and Odean	https://doi.org/10.1093/rfs/hhm079	Peer-reviewed journal	Retail stock-buying attention evidence
+S29	Muchnik, Aral and Taylor	https://pubmed.ncbi.nlm.nih.gov/23929980/	Peer-reviewed experiment	Online ratings social influence
+S30	Przybylski et al.	https://www.sciencedirect.com/science/article/pii/S0747563213000800	Peer-reviewed journal	FOMO construct, external validity limited
+S31	Pump protocol dashboard	https://defillama.com/protocol/pump?fees=false&revenue=true&volume=true	Data aggregator	Product scopes and revenue definitions
+S32	Bubblemaps December index and MELANIA follow-up	https://blog.bubblemaps.io/huge-sell-offs-on-melania/	Investigator report	December 9–11 related items and historical MELANIA amounts
+S33	Derulo and Bubblemaps account	https://cointelegraph.com/news/jason-derulo-sold-token-after-saying-he-wouldnt-bubblemaps	Reporting	June 2024 allegations and response
+S34	Solana mainnet public JSON-RPC	https://api.mainnet-beta.solana.com	Primary chain access	Finalized transaction snapshots, evidence/rpc/
+S35	2026 Pump Q4 report	https://pumpfunnews.com/reports/state-of-q4-2026/	Independent sector report	Through late November, not a full quarter
+S36	Dogecoin tipping	https://dogecoin.com/dogepedia/faq/dogecoin-is-a-joke/	Project history	Reddit tipping bot
+S37	MemeFees change log	https://memefees.com/changelog	Secondary monitor	Block0 rule tracked in December
+S38	PumpData first week Block0 study	https://pumpdata.fun/research/pump-fun-block-0-fee-first-week	Vendor analysis	11 December report, two seven-day SOL-curve windows
+S39	BlockPinned first 11 hours	https://terminal.blockpinned.com/en/analysis/20261205-pump-not-all-of-pumpfuns-new-block0-fees-go-toward-pump-buybacks-at-the-same-rate/	Vendor analysis	5 December stratified fee routing interpretation and Solscan receipts
+S40	BONKbot referral terms	https://docs.bonkbot.io/rewards/referrals	Operator documentation	Telemetry and Telegram program terms
+S41	Pump terms of use	https://pump.fun/docs/terms-and-conditions	Operator terms	Section 4.9 referral vault and variable fee share
+S42	Marino et al. Pump.fun preprint	https://arxiv.org/html/2602.14860v1	Preprint	September 2025 cohort, dataset counts and printed rate
+S43	Pump Anchor program IDL	https://github.com/pump-fun/pump-public-docs/blob/main/idl/pump.json	Protocol documentation	Block0 setter discriminator and u64 argument
+S44	BlockPinned Pump financial snapshot	https://terminal.blockpinned.com/en/pump/	Vendor dashboard	December 14 supply snapshot and November revenue scope
+S45	PumpData monthly launch counts	https://pumpdata.fun/research/pump-fun-launches-per-month	Vendor analysis	March 2025 to partial October 2026; platform-specific counts

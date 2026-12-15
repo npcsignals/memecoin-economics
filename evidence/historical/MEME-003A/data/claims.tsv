@@ -1,0 +1,22 @@
+id	status	claim	evidence	qualification
+W01	CONFIRMED	The Solana signer initialized and minted the exact WOLF mint.	wolf-creator-01.json | wolf-creator-03.json	Account role established for mint and freeze authority.
+W02	CONFIRMED	A finalized Ethereum log records 15000 USDC credited to the bridge maker before the WOLF order.	eth-fund-log-0.json | eth-fund-block-4.json	Opening spendable balance and customer identity unresolved.
+W03	CONFIRMED	The 3542.924399 USDC Ethereum deposit and 25 SOL fulfillment are paired by exact deBridge order ID.	wolf-eth-receipt.json | wolf-creator-00.json | wolf-order.json	Independent ledger events plus bridge index. Fulfiller liquidity is a separate role.
+W04	CONFIRMED	The creator seeded Raydium with 1bn WOLF and 20 WSOL.	wolf-creator-03.json | wolf-creator-10.json	Pool state and shared AMM authority use different addresses.
+W05	CONFIRMED	19.999999998 to 20 SOL of the 20 SOL seed is attributable to the 25 SOL bridge credit by conservation.	wolf-creator-index-0.json | scripts/replay.py	Two other lamports could have contributed.
+W06	CONFIRMED	The same maker placed four orders in the same Ethereum block for four addresses that bought WOLF 11 to 17 seconds after seeding.	eth-block-receipts-4.json | data/linked-buyers.csv | wolf-buyer-history-*	Pairs use order ID plus finalized receipts; dollar extraction and ownership unresolved.
+W07	CONFIRMED	The issuer co-signed and thawed/refroze the reserve in the four swaps.	wolf-creator-12.json through wolf-creator-15.json	Verifies participation in execution and technical reserve control.
+W08	CONFIRMED	The verified linked buys credited 0.05444 WSOL to the pool.	data/linked-buyers.csv | scripts/replay.py	Sum of four exact quotes. No trader P&L or representative estimate.
+W09	CONFIRMED	Freeze authority and mint authority were disabled and the initial LP allocation was subsequently burned.	wolf-owner-164.json | wolf-owner-165.json | wolf-owner-166.json	Separate three transactions; LP burn is distinct from withdrawal.
+W10	SUPPORTED	Bubblemaps reproduces evidence of a public March 8 wallstreetbets post about this mint.	S01	Time and promotion payment unresolved.
+W11	UNRESOLVED	The exact path to the prior MELANIA–LIBRA reference node is established.	S01 | data/libra-era-bridge.csv | data/melania-bridge.csv	No exact replayable connection found. A published allegation remains.
+W12	UNRESOLVED	Wallet roles identify common beneficial ownership, unlawful trading or net value extracted from followers.	S01 | W03 | W06 | W07	Economic link and execution gate do not settle ownership, legality or P&L.
+W13	CONTRADICTED	The 25 SOL source order was an Avalanche-to-Solana transfer.	wolf-eth-receipt.json | wolf-order.json | wolf-creator-00.json	Its source was Ethereum. Earlier Avalanche provenance could still exist.
+W14	CONFIRMED	144 sampled creator-address receipts meet the quoted buy and freeze-gate test.	scripts/replay.py | data/transactions.csv	Success-only and address-selected sample. Multiple receipts were unavailable.
+A01	CONFIRMED	Bitquery published the Arena allegations and rounded figures in October 2026.	S02	Confirms publication only.
+A02	UNRESOLVED	The Arena example can be paired to one mint and finalized transaction sequence.	S02 | arena-mint-*	No case-specific identifier located in the public page or among checked candidates.
+A03	CONTRADICTED	The indexed September 2026 Meteora candidate pair fits the described PumpSwap venue and sampling window.	arena-mint-2.json | S02	The same mint could have other pools; this pair fails two tests.
+A04	UNRESOLVED	The quoted gross amounts establish realized net profit, authentic independent demand or common ownership.	S02 | scripts/replay.py	Counterparty provenance, chain receipts, cost lots and inventory missing.
+A05	CONFIRMED	Pump publishes several activity-linked fees and a conditional referral share in current terms.	S03 | S04	Case-specific historical configuration unverified. October 2026 terms outside Arena study period.
+X01	UNRESOLVED	Arena and WOLF are connected economically or identify a shared organization.	A02 | W11	No link was independently recovered. Scope is bounded.
+W15	CONFIRMED	The four original buyer token accounts show only their acquisitions in captured histories and retain the original token balances in a later finalized snapshot.	wolf-buyer-ata-12.json through wolf-buyer-ata-15.json | wolf-buyer-ata-state.json	Bounded observation for the four lots; no inferred trade results or other-wallet ownership.

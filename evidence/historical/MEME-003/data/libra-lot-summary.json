@@ -1,0 +1,6 @@
+{
+  "entry_usdc": 1600000.0,
+  "sampled_sale_usdc": "3903334.056443",
+  "sampled_pnl_usdc": "3118328.93",
+  "qualification": "Conditional allocation using verified original lot unit cost; excludes missing rows, non-USDC costs and other inventory."
+}

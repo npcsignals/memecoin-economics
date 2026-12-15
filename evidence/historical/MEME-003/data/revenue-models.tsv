@@ -1,0 +1,11 @@
+model	payer	recipient	trigger	requires_member_profit	classification	source_refs	alignment_or_conflict
+Subscriptions	Member	Community operator	Billing period or access purchase	No	CONFIRMED	P04 P05	Retention can reward useful education; promotions can select success stories
+Token sponsorship	Sponsor	Promoter	Contract, approved post or attention metric	No under fixed compensation	CONFIRMED	P09 P10	Terms and financial relationship affect credibility
+Token allocation	Issuer treasury or distribution reserve	Recipients or promoter	Allocation or vesting	No; monetization depends on liquidity and execution	SUPPORTED	N20 N21 S12	Airdrops can distribute value; paid allocations may create undisclosed sale incentives
+Referrals	Trader via eligible fee	Referrer and platform	Qualifying activity	No	CONFIRMED	P03 P07 P08	Rebate or grants can benefit community; extra volume benefits recipient
+Trading infrastructure	Trader	Bot operator, network recipients or routing service	Successful swap for example fee; network fees separately	No	CONFIRMED	P06 N27	Service can improve execution, while costs can exceed execution benefit
+Callout rewards	Reward distributor	Eligible recipients	Discretionary activity-based metric	No documented member profit condition	CONFIRMED	P01 P02 P13	Public incentive can subsidize discovery; per-call economics and ultimate funding incidence unverified
+Creator fee	Trader through swap	Authorized fee recipient	Protocol trade fee rule	No	CONFIRMED	P03 N28	Funds creator work; fee may remain payable when the trader loses
+Trader inventory	Market counterparty or pool	Position owner	Sale of matched lot	Own result only	CONFIRMED	N27 N28	Community and promoter can gain on same trend; concentrated exits can make liquidity scarce
+LP fee and inventory	Trader and market risk	Pool liquidity provider	Trade fee and inventory repricing	No for fee; own net outcome risky	CONFIRMED	P03 N28	Depth supports execution; gross fees can coexist with net inventory losses
+Treasury subsidy	Treasury or other source identified only at immediate address	Distributor or beneficiaries	Authorized transfer	No documented dependence	SUPPORTED	P13 N04 N05	Can attract users; funding receipt does not establish who pays after incidence

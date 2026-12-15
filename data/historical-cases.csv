@@ -1,0 +1,38 @@
+key,case,role,claims,scope
+MEME-001/K01,Matched entry and exit on one Pump-origin mint,Historical selection,C20,Unknown funding origin and promotion exposure; no inference of motive
+MEME-001/K02,Sahil Files JASON and MOTHER lead,Historical selection,C21 C22 C33 C36 C37,Ordinary exchange withdrawal or unrelated settlement; identity and purpose unresolved
+MEME-001/K03,MELANIA LIBRA and WOLF,Historical selection,C23 C24,Shared services and legitimate counterparties possible; bridge replay and ownership unresolved
+MEME-001/K04,Arena,Historical selection,C18 C19,Pre-funding and concentration do not establish common control; missing independent replay
+MEME-001/K05,PEPE,Historical selection,C03 C30,No independent receipt replay or adjudication here
+MEME-001/K06,Operation Token Mirrors,Historical selection,C26,Separate cases and venue; outcomes do not transfer to other actors
+MEME-001/K07,December Block0 activation,Historical selection,C10 C13 C14 C38 C42,Before-after evidence cannot identify coordination or displacement size
+MEME-002/K01,Matched entry and exit on one Pump-origin mint,Historical selection,C20,Unknown funding origin and promotion exposure; no inference of motive
+MEME-002/K02,Sahil Files JASON and MOTHER lead,Historical selection,C21 C22 C33 C36 C37,Ordinary exchange withdrawal or unrelated settlement; identity and purpose unresolved
+MEME-002/K03,MELANIA LIBRA and WOLF,Historical selection,C23 C24,Shared services and legitimate counterparties possible; bridge replay and ownership unresolved
+MEME-002/K04,Arena,Historical selection,C18 C19,Pre-funding and concentration do not establish common control; missing independent replay
+MEME-002/K05,PEPE,Historical selection,C03 C30,No independent receipt replay or adjudication here
+MEME-002/K06,Operation Token Mirrors,Historical selection,C26,Separate cases and venue; outcomes do not transfer to other actors
+MEME-002/K07,December Block0 activation,Historical selection,C10 C13 C14 C38 C42,Before-after evidence cannot identify coordination or displacement size
+MEME-002/K08,JASON payment and promotion lead,Historical selection,M02–M30 and CASES.md,No verified consideration or recipient identity
+MEME-002/K09,MELANIA early trade and bridge lead,Historical selection,M02–M30 and CASES.md,Full inventory and EVM redemption tie incomplete
+MEME-002/K10,LIBRA asset conversion,Historical selection,M02–M30 and CASES.md,"Do not sum swaps, onward movements and loss claims"
+MEME-002/K11,WOLF deployment and recurrence,Historical selection,M02–M30 and CASES.md,Full earlier bridge path and benefited actors unresolved
+MEME-002/K12,Arena accounting lead,Historical selection,M02–M30 and CASES.md,"Pool mint, precise time and address pair unavailable in evidence excerpt"
+MEME-002/K13,Callout distribution,Historical selection,M02–M30 and CASES.md,Broader payout census and payer exposure are distinct
+MEME-002/K14,BONK historical distribution,Historical selection,M02–M30 and CASES.md,Survivorship and 50% vs 52% allocation definition
+MEME-002/K15,DOGE public community funding,Historical selection,M02–M30 and CASES.md,No matched chain-window comparison to targeted Solana venues
+MEME-003/K01,Matched entry and exit on one Pump-origin mint,Historical selection,C20,Unknown funding origin and promotion exposure; no inference of motive
+MEME-003/K02,Sahil Files JASON and MOTHER lead,Historical selection,C21 C22 C33 C36 C37,Ordinary exchange withdrawal or unrelated settlement; identity and purpose unresolved
+MEME-003/K03,MELANIA LIBRA and WOLF,Historical selection,C23 C24,Shared services and legitimate counterparties possible; bridge replay and ownership unresolved
+MEME-003/K04,Arena,Historical selection,C18 C19,Pre-funding and concentration do not establish common control; missing independent replay
+MEME-003/K05,PEPE,Historical selection,C03 C30,No independent receipt replay or adjudication here
+MEME-003/K06,Operation Token Mirrors,Historical selection,C26,Separate cases and venue; outcomes do not transfer to other actors
+MEME-003/K07,December Block0 activation,Historical selection,C10 C13 C14 C38 C42,Before-after evidence cannot identify coordination or displacement size
+MEME-003/K08,JASON payment and promotion lead,Historical selection,M02–M30 and CASES.md,No verified consideration or recipient identity
+MEME-003/K09,MELANIA early trade and bridge lead,Historical selection,M02–M30 and CASES.md,Full inventory and EVM redemption tie incomplete
+MEME-003/K10,LIBRA asset conversion,Historical selection,M02–M30 and CASES.md,"Do not sum swaps, onward movements and loss claims"
+MEME-003/K11,WOLF deployment and recurrence,Historical selection,M02–M30 and CASES.md,Full earlier bridge path and benefited actors unresolved
+MEME-003/K12,Arena accounting lead,Historical selection,M02–M30 and CASES.md,"Pool mint, precise time and address pair unavailable in evidence excerpt"
+MEME-003/K13,Callout distribution,Historical selection,M02–M30 and CASES.md,Broader payout census and payer exposure are distinct
+MEME-003/K14,BONK historical distribution,Historical selection,M02–M30 and CASES.md,Survivorship and 50% vs 52% allocation definition
+MEME-003/K15,DOGE public community funding,Historical selection,M02–M30 and CASES.md,No matched chain-window comparison to targeted Solana venues

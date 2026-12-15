@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Community Is the Product | NPCsignals</title>
+<style>
+:root{color-scheme:dark;--bg:#101614;--panel:#19221e;--text:#f1f4ea;--sub:#bbcbbf;--mint:#c0f779;--line:#354840}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,sans-serif}main,header,footer{width:min(100% - 2.4rem,72rem);margin:auto}a{color:var(--mint);text-underline-offset:.2em}a:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--mint);outline-offset:4px}header{padding:1.3rem 0;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between}nav{display:flex;gap:.65rem 1.2rem;flex-wrap:wrap}h1,h2,h3{line-height:1.08;margin:0 0 1rem}h1{font:clamp(3.1rem,9vw,7.5rem)/.98 Georgia,serif;max-width:10ch;letter-spacing:-.05em}h2{font:clamp(2rem,5vw,3.5rem)/1.1 Georgia,serif}h3{font-size:1.35rem;margin-top:2rem}p{margin:.6rem 0 1.1rem;max-width:74ch}.hero{margin:0;padding:clamp(3rem,10vw,8rem) 0;border-bottom:1px solid var(--line);background:radial-gradient(ellipse at 75% 58%,#293a29,transparent 57%)}.hero p{font-size:clamp(1.12rem,3vw,1.55rem);max-width:38ch}small,.muted{color:var(--sub)}.meta,.id{font-family:ui-monospace,monospace;color:var(--mint)}section{margin:3rem 0;scroll-margin:1rem}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:1rem}details{border:1px solid var(--line);border-radius:.55rem;padding:.75rem 1rem;margin:0 0 .65rem;background:var(--panel);scroll-margin:1rem}summary{cursor:pointer;font-weight:650}details p{margin:.75rem 0 .25rem}li{margin-bottom:.7rem}.chart ul{list-style:none;padding:0}.chart li div{display:flex;justify-content:space-between;gap:.4rem;flex-wrap:wrap}.chart strong{font-variant-numeric:tabular-nums}meter{width:100%;height:.8rem;margin:.4rem 0;accent-color:var(--mint)}meter::-webkit-meter-optimum-value{background:var(--mint)}article{max-width:76ch}.claim-link{font:.8rem ui-monospace,monospace;white-space:nowrap}input,select{font:inherit;color:var(--text);background:var(--panel);border:1px solid var(--line);border-radius:.35rem;padding:.35rem .6rem;max-width:100%}.filters{display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:1rem}.scroll{overflow:auto;border:1px solid var(--line);border-radius:.45rem}table{border-collapse:collapse;min-width:43rem;width:100%;font-variant-numeric:tabular-nums}th,td{padding:.45rem .65rem;text-align:left;border-bottom:1px solid var(--line)}tr{scroll-margin:1rem}tr:target,details:target,li:target{outline:2px solid var(--mint);outline-offset:-2px}footer{padding:1rem 0 2rem;border-top:1px solid var(--line)}
+</style>
+<header><strong>NPCsignals</strong><nav aria-label="Sections"><a href="#measures">Market evidence</a><a href="#article">Article</a><a href="#claims">Claims</a><a href="#transactions">Transactions</a><a href="#sources">Sources</a></nav></header>
+<div class="hero"><main><p class="meta">MEME-001 · 14 DECEMBER 2026</p><h1>The Community Is the Product</h1><p>How open memecoin launches made attention easier to monetize</p><small>Private review · Publication NO-GO</small></main></div>
+<main>
+<section id="measures"><h2>Market evidence</h2><div class="grid">@CHARTS@</div></section>
+<section id="article"><h2>Article draft</h2><article>@ARTICLE@</article></section>
+<section id="claims"><h2>Claim register</h2><div class="filters"><label>Search <input id="search" type="search"></label><label>Evidence status <select id="classification"><option value="">All</option><option>CONFIRMED</option><option>SUPPORTED</option><option>UNRESOLVED</option><option>CONTRADICTED</option></select></label></div><p id="result-count" class="muted" role="status"></p><div id="claim-list">@CLAIMS@</div></section>
+<section id="transactions"><h2>Verified Solana transactions</h2><p>Finalized public records. Amounts are in SOL. The first four rows show native wallet balance changes. Subsequent rows show parsed transfers between addresses.</p><div class="scroll" tabindex="0" aria-label="Scrollable transaction table"><table><thead><tr><th>Transaction</th><th>UTC</th><th>Slot</th><th>Measure</th><th>SOL</th><th data-package>Snapshot</th></tr></thead><tbody>@TRANSACTIONS@</tbody></table></div><h3>December Block0 receipts</h3><ul>@BLOCK0@</ul></section>
+<section id="sources"><h2>Sources</h2><ol>@SOURCES@</ol></section>
+<nav data-package aria-label="Package files"><a href="CLAIM_REGISTER.csv">Claim CSV</a><a href="CASE_REGISTER.csv">Case CSV</a><a href="data/matched-trades.csv">Trade CSV</a><a href="data/funding-transfers.csv">Funding CSV</a><a href="article/MEME-001-article.md">Article Markdown</a><a href="METHODOLOGY.md">Methodology</a><a href="qa/MEME-001-quality-review.md">Quality review</a></nav>
+</main>
+<footer>Document, not judge.</footer>
+<script>
+const search = document.querySelector('#search');
+const statusFilter = document.querySelector('#classification');
+const claimRows = [...document.querySelectorAll('#claim-list details')];
+function filterClaims() {
+    const query = search.value.trim().toLowerCase();
+    let count = 0;
+    for (const row of claimRows) {
+        const visible = (!statusFilter.value || row.dataset.state === statusFilter.value)
+            && row.textContent.toLowerCase().includes(query);
+        row.hidden = !visible;
+        count += Number(visible);
+    }
+    document.querySelector('#result-count').textContent = count + ' claims shown';
+}
+function revealClaim() {
+    const target = document.getElementById(location.hash.slice(1));
+    if (!target || !target.matches('#claim-list details')) return;
+    if (target.hidden) {
+        search.value = '';
+        statusFilter.value = '';
+        filterClaims();
+    }
+    target.open = true;
+    target.scrollIntoView();
+}
+search.addEventListener('input', filterClaims);
+statusFilter.addEventListener('change', filterClaims);
+window.addEventListener('hashchange', revealClaim);
+filterClaims();
+revealClaim();
+</script>
+</html>

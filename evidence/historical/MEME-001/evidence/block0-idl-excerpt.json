@@ -1,0 +1,80 @@
+{
+  "name": "set_block0_tax_bps",
+  "discriminator": [
+    68,
+    251,
+    149,
+    89,
+    117,
+    16,
+    71,
+    128
+  ],
+  "accounts": [
+    {
+      "name": "global",
+      "writable": true,
+      "pda": {
+        "seeds": [
+          {
+            "kind": "const",
+            "value": [
+              103,
+              108,
+              111,
+              98,
+              97,
+              108
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "authority",
+      "writable": true,
+      "signer": true,
+      "relations": [
+        "global"
+      ]
+    },
+    {
+      "name": "event_authority",
+      "pda": {
+        "seeds": [
+          {
+            "kind": "const",
+            "value": [
+              95,
+              95,
+              101,
+              118,
+              101,
+              110,
+              116,
+              95,
+              97,
+              117,
+              116,
+              104,
+              111,
+              114,
+              105,
+              116,
+              121
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "program"
+    }
+  ],
+  "args": [
+    {
+      "name": "block0_tax_bps",
+      "type": "u64"
+    }
+  ]
+}

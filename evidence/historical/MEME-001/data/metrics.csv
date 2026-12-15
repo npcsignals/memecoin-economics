@@ -1,0 +1,18 @@
+metric,cohort,value,unit,source,claim
+Category average daily trading volume,2023,1.1,USD bn,S04,C06
+Category average daily trading volume,2024,9.7,USD bn,S04,C06
+Newly traded Solana tokens,2025-11-01 to 2026-10-07,11.5,million,S07,C07
+Pump share of newly traded Solana tokens,2025-11-01 to 2026-10-07,78,percent,S07,C07
+No trade after launch day,2025-11-01 to 2026-10-07,79,percent,S07,C08
+Fast graduations observed (coverage ~6 minutes),2026-05-08 to 2026-06-10,0.198,percent,S08,C09
+Graduated within 7 days,2026-11-26 to 2026-12-02,1.91,percent,S09,C09
+Positive wallet results as published,April 2026 CoinGecko,73.3,percent,S11,C17
+Positive wallet results attempted replication,April 2026 Bitquery,27,percent,S10,C17
+Negative wallet cash outcomes,Ten selected launch weeks,74,percent,S10,C15
+Gains attributed to top 1% of wallets,Ten selected launch weeks,56,percent,S10,C15
+Large apparent wins classified as trade profit,2025-10-30 to 2026-08-30,26,percent of reported dollars,S12,C18
+Large apparent wins from handed-off tokens,2025-10-30 to 2026-08-30,51,percent of reported dollars,S12,C18
+Noncreator buys in creation block,PumpData week before the fee,24.55,percent,S38,C13
+Noncreator buys in creation block,PumpData first week under the fee,17.29,percent,S38,C13
+Blocks 1–10 share of curve buy SOL,PumpData week before the fee,4.42,percent,S38,C14
+Blocks 1–10 share of curve buy SOL,PumpData first week under the fee,4.73,percent,S38,C14
