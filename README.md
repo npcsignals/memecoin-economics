@@ -3,7 +3,7 @@
 **Who profits when the community trades?**  
 NPCsignals · 15 December 2026 · Document, not judge.
 
-Start with the [article](article/MEME-005-medium-final.md), the [Pages presentation](docs/index.html), or the [findings](FINDINGS.md). The working article contains a reserved URL token for the Pages address. This repository package is staged for editorial approval.
+Start with the [article](article/MEME-005-medium-final.md), the [live Pages presentation](https://npcsignals.github.io/memecoin-economics/), or the [findings](FINDINGS.md). The working article contains a reserved URL token for the Pages address. This repository package is staged for editorial approval.
 
 | Resource | Contents |
 |---|---|

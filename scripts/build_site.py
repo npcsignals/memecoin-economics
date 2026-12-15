@@ -147,7 +147,7 @@ def page(standalone=False):
     csv_ref=uri(DOCS/'downloads/transactions.csv','text/csv') if standalone else 'downloads/transactions.csv'
     return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Community Is the Product | NPCsignals</title><meta name="description" content="Who profits when the community trades? A source and transaction review."><style>{CSS}</style></head><body>
 <header><nav aria-label="Main"><strong>NPCSIGNALS</strong><a href="#article">Article</a><a href="#evidence">Case evidence</a><a href="#claims">Claims</a><a href="#downloads">Downloads</a></nav>
-<div class="hero"><div class="overline">MEME-004 · 15 DECEMBER 2026</div><h1>The Community Is the Product</h1><p class="sub">Who profits when the community trades?</p><p>NPCsignals · Document, not judge.</p>
+<div class="hero"><div class="overline">MEME-005 · 15 DECEMBER 2026</div><h1>The Community Is the Product</h1><p class="sub">Who profits when the community trades?</p><p>NPCsignals · Document, not judge.</p>
 <img src="{uri(ROOT/'visualizations/01-hero.png','image/png')}" alt="Editorial illustration of a crowd gathered around a green trading screen" width="1440" height="810"></div></header>
 <main><article id="article">{render_article()}</article>
 <section id="evidence" class="boundary"><h2>Case evidence</h2><p>Explore matched receipts and the limits of each finding. Transferred capital and verified cash flows describe a ledger. Profit and ownership require additional evidence.</p>{evidence()}</section>
